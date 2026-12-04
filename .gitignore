@@ -1,0 +1,44 @@
+# Simple Pest Supplies
+# Ignore everything by default
+/*
+
+# Repository documentation
+!/.gitignore
+!/README.md
+
+# Allow custom development folders
+!/wp-content/
+/wp-content/*
+
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/simple-pest-child/
+
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/simple-pest-custom/
+
+# Protect sensitive information
+wp-config.php
+.env
+.env.*
+*.sql
+*.sqlite
+*.db
+*.pem
+*.key
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Development files
+.vscode/
+.idea/
+node_modules/
+
+# Backup files
+*.bak
+*.zip
+*.tar.gz
