@@ -1,0 +1,23 @@
+/*
+Theme Name: Simple Pest Supplies
+Description: Custom Blocksy child theme for Simple Pest Supplies.
+Author: AnthraScale LLC
+Template: blocksy
+Version: 1.0.0
+Text Domain: simple-pest-child
+*/
+
+/* ==========================================
+   SIMPLE PEST SUPPLIES
+   Global Brand Variables
+   ========================================== */
+
+   :root {
+    --sps-primary: #56852D;
+    --sps-dark: #292929;
+    --sps-white: #FFFFFF;
+    --sps-light: #F5F5F5;
+
+    --sps-font-heading: "Montserrat", sans-serif;
+    --sps-font-body: "Inter", sans-serif;
+}
