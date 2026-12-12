@@ -21,3 +21,149 @@ Text Domain: simple-pest-child
     --sps-font-heading: "Montserrat", sans-serif;
     --sps-font-body: "Inter", sans-serif;
 }
+
+/* ==========================================
+   SIMPLE PEST SUPPLIES
+   Custom Product Search
+   ========================================== */
+
+   .sps-product-search {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    max-width: 600px;
+    height: 46px;
+    margin: 0;
+    background: #FFFFFF;
+    border: 1px solid #E2E2E2;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+/* Search input */
+
+.sps-product-search .sps-search-input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0 15px;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    background: #FFFFFF;
+    color: var(--sps-dark);
+    font-family: var(--sps-font-body);
+    font-size: 14px;
+    font-weight: 400;
+    box-shadow: none;
+}
+
+/* Placeholder */
+
+.sps-product-search .sps-search-input::placeholder {
+    color: #757575;
+    opacity: 1;
+}
+
+/* Search button */
+
+.sps-product-search .sps-search-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 50px;
+    min-height: 0;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    background: #416722;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Hover effect */
+
+.sps-product-search .sps-search-button:hover {
+    background: var(--sps-dark);
+}
+
+/* Keyboard accessibility */
+
+.sps-product-search:focus-within {
+    border-color: #416722;
+    outline: 2px solid #416722;
+    outline-offset: 2px;
+}
+
+.sps-product-search .sps-search-button:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: -4px;
+}
+
+/* Responsive search */
+
+@media (max-width: 999px) {
+    .sps-product-search {
+        max-width: 100%;
+    }
+}
+/* Desktop header search container */
+
+.sps-header-search {
+    width: clamp(280px, 35vw, 600px);
+    max-width: 100%;
+}
+/* ==========================================
+   Responsive Header Search
+   ========================================== */
+
+/* Hide original mobile search by default */
+
+.sps-mobile-search {
+    display: none;
+}
+
+/* Tablet search bar */
+
+@media (min-width: 690px) and (max-width: 999px) {
+
+    .sps-header-search {
+        width: clamp(200px, 35vw, 350px);
+        max-width: 100%;
+    }
+
+    .sps-product-search {
+        height: 42px;
+    }
+
+    .sps-product-search .sps-search-input {
+        font-size: 13px;
+    }
+
+    .sps-product-search .sps-search-button {
+        flex-basis: 44px;
+    }
+}
+
+/* Mobile search icon */
+
+@media (max-width: 689px) {
+
+    .sps-header-search {
+        display: none;
+    }
+
+    .sps-mobile-search {
+        display: flex;
+        align-items: center;
+    }
+
+    .sps-mobile-search .ct-label {
+        display: none;
+    }
+}
