@@ -172,3 +172,134 @@ add_shortcode(
     'sps_trust_icon',
     'sps_trust_icon_shortcode'
 );
+
+/**
+ * Simple Pest Supplies
+ * Dynamic WooCommerce category cards.
+ *
+ * Shortcode: [sps_product_categories]
+ */
+function sps_product_categories_shortcode() {
+
+    if ( ! taxonomy_exists( 'product_cat' ) ) {
+        return '';
+    }
+
+    $category_slugs = array(
+        'insect-control',
+        'rodent-control',
+        'equipment',
+        'safety-ppe',
+        'traps-monitoring',
+        'application-supplies',
+    );
+
+    ob_start();
+    ?>
+
+    <div class="sps-category-grid">
+
+        <?php foreach ( $category_slugs as $slug ) :
+
+            $category = get_term_by(
+                'slug',
+                $slug,
+                'product_cat'
+            );
+
+            if ( ! $category || is_wp_error( $category ) ) {
+                continue;
+            }
+
+            $category_url = get_term_link( $category );
+
+            if ( is_wp_error( $category_url ) ) {
+                continue;
+            }
+
+            $thumbnail_id = absint(
+                get_term_meta(
+                    $category->term_id,
+                    'thumbnail_id',
+                    true
+                )
+            );
+
+            $image_html = $thumbnail_id
+                ? wp_get_attachment_image(
+                    $thumbnail_id,
+                    'medium',
+                    false,
+                    array(
+                        'class' => 'sps-category-image',
+                        'alt' => '',
+                        'loading' => 'lazy',
+                    )
+                )
+                : '';
+
+        ?>
+
+            <a class="sps-category-card"
+               href="<?php echo esc_url( $category_url ); ?>">
+
+                <div class="sps-category-media">
+
+                    <?php if ( $image_html ) : ?>
+
+                        <?php echo $image_html; ?>
+
+                    <?php else : ?>
+
+                        <span class="sps-category-placeholder"
+                              aria-hidden="true">
+
+                            <svg width="48"
+                                 height="48"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.5"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <path d="M12 3 3 7.5 12 12 21 7.5 12 3Z"/>
+                                <path d="M3 7.5V17L12 21L21 17V7.5"/>
+                                <path d="M12 12V21"/>
+
+                            </svg>
+
+                        </span>
+
+                    <?php endif; ?>
+
+                </div>
+
+                <div class="sps-category-content">
+
+                    <h3>
+                        <?php echo esc_html( $category->name ); ?>
+                    </h3>
+
+                    <span class="sps-category-link">
+                        Shop Category
+                        <span aria-hidden="true">&rarr;</span>
+                    </span>
+
+                </div>
+
+            </a>
+
+        <?php endforeach; ?>
+
+    </div>
+
+    <?php
+
+    return ob_get_clean();
+}
+
+add_shortcode(
+    'sps_product_categories',
+    'sps_product_categories_shortcode'
+);
