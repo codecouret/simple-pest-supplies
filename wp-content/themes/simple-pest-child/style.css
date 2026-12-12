@@ -167,3 +167,46 @@ Text Domain: simple-pest-child
         display: none;
     }
 }
+
+/* ==========================================
+   Trust and Credibility Section
+   ========================================== */
+
+   .sps-trust-section {
+    background-color: var(--sps-light);
+}
+
+.sps-trust-columns {
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+.sps-trust-columns .wp-block-column {
+    text-align: center;
+}
+
+.sps-trust-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    color: #416722;
+    background-color: #E9EEE5;
+    border-radius: 50%;
+}
+
+.sps-trust-icon svg {
+    display: block;
+    width: 32px;
+    height: 32px;
+}
+
+.sps-trust-section h3 {
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+.sps-trust-section p {
+    margin-top: 0;
+}

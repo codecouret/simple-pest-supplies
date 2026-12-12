@@ -113,3 +113,62 @@ add_filter(
     10,
     1
 );
+
+/**
+ * Simple Pest Supplies
+ * Trust and credibility icons.
+ */
+function sps_trust_icon_shortcode( $atts ) {
+
+    $atts = shortcode_atts(
+        array(
+            'type' => 'supplies',
+        ),
+        $atts,
+        'sps_trust_icon'
+    );
+
+    $icons = array(
+
+        'supplies' =>
+            '<path d="M12 3 3 7.5 12 12 21 7.5 12 3Z"/>
+             <path d="M3 7.5V17L12 21L21 17V7.5"/>
+             <path d="M12 12V21"/>
+             <path d="M7.5 5.25L16.5 9.75"/>',
+
+        'industry' =>
+            '<path d="M12 22S20 18 20 10V5L12 2 4 5V10C4 18 12 22 12 22Z"/>
+             <path d="M9 12L11 14L15 10"/>',
+
+        'support' =>
+            '<path d="M3 14V12A9 9 0 0 1 21 12V14"/>
+             <rect x="3" y="12" width="4" height="7" rx="2"/>
+             <rect x="17" y="12" width="4" height="7" rx="2"/>
+             <path d="M19 19C19 21 16 22 12 22"/>',
+    );
+
+    $type = $atts['type'];
+
+    if ( ! isset( $icons[ $type ] ) ) {
+        return '';
+    }
+
+    return '<span class="sps-trust-icon">
+        <svg width="40" height="40"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.7"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true"
+             focusable="false">'
+             . $icons[ $type ] .
+        '</svg>
+    </span>';
+}
+
+add_shortcode(
+    'sps_trust_icon',
+    'sps_trust_icon_shortcode'
+);
