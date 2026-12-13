@@ -438,3 +438,142 @@ Text Domain: simple-pest-child
         font-size: 13px;
     }
 }
+
+/* =========================================
+   Simple Pest Supplies - Company Introduction
+   ========================================= */
+
+.sps-about-section {
+    background-color: #E9EEE5 !important;
+}
+
+.sps-about-columns {
+    max-width: 1200px;
+    margin-inline: auto;
+    align-items: center;
+}
+
+/* Company image */
+
+.sps-about-image {
+    margin: 0;
+}
+
+.sps-about-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Company benefits */
+
+.sps-about-benefits {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0;
+}
+
+.sps-about-benefits li {
+    position: relative;
+    padding-left: 32px;
+    margin-bottom: 14px;
+    color: var(--sps-dark);
+    line-height: 1.6;
+}
+
+.sps-about-benefits li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #416722;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Tablet layout */
+
+@media (max-width: 999px) {
+    .sps-about-section {
+        padding-top: 56px !important;
+        padding-bottom: 56px !important;
+    }
+
+    .sps-about-section h2 {
+        font-size: 30px !important;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 689px) {
+    .sps-about-section {
+        padding-top: 40px !important;
+        padding-bottom: 40px !important;
+    }
+
+    .sps-about-section h2 {
+        font-size: 28px !important;
+    }
+
+    .sps-about-columns {
+        gap: 24px !important;
+    }
+
+    .sps-about-benefits li {
+        font-size: 15px;
+    }
+}
+/* Company introduction - final refinements */
+
+.sps-about-section ul.sps-about-benefits {
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+
+.sps-about-benefits li {
+    list-style: none !important;
+}
+
+.sps-about-benefits li::marker {
+    content: "";
+}
+.sps-about-columns > .wp-block-column {
+    --wp--style--block-gap: 20px;
+}
+
+.sps-about-columns > .wp-block-column > * {
+    margin-block-start: 0 !important;
+    margin-block-end: 0 !important;
+}
+
+.sps-about-columns > .wp-block-column > * + * {
+    margin-block-start: 20px !important;
+}
+/* Company introduction button */
+
+/* Company introduction button */
+
+.sps-about-section .wp-block-buttons {
+    justify-content: flex-start;
+}
+
+.sps-about-section .wp-block-button {
+    width: fit-content !important;
+    max-width: 100%;
+    flex: 0 0 auto;
+}
+
+.sps-about-section .wp-block-button__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto !important;
+    padding: 14px 28px !important;
+    min-height: 48px;
+    box-sizing: border-box;
+    text-align: center;
+    border-radius: 4px;
+}
