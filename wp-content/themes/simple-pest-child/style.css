@@ -376,3 +376,65 @@ Text Domain: simple-pest-child
     }
 
 }
+
+/* =========================================
+   Simple Pest Supplies - Global Product Cards
+   ========================================= */
+
+/* Homepage featured product grid */
+
+.sps-featured-section ul.products {
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+/* Storefront product cards */
+
+.woocommerce ul.products li.product {
+    background-color: var(--sps-white);
+    border: 1px solid #E2E2E2;
+    border-radius: 8px;
+    padding: 16px;
+    box-sizing: border-box;
+    transition: box-shadow 0.2s ease;
+}
+
+.woocommerce ul.products li.product:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Product purchase buttons */
+
+.woocommerce ul.products li.product .ct-woo-card-actions {
+    width: 100%;
+}
+
+.woocommerce ul.products li.product a.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 44px;
+    box-sizing: border-box;
+    background-color: #416722;
+    color: #FFFFFF;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.woocommerce ul.products li.product a.button:hover {
+    background-color: #292929;
+    color: #FFFFFF;
+}
+
+/* Mobile product cards */
+
+@media (max-width: 689px) {
+    .woocommerce ul.products li.product {
+        padding: 12px;
+    }
+
+    .woocommerce ul.products li.product a.button {
+        font-size: 13px;
+    }
+}
