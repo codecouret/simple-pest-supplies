@@ -577,3 +577,150 @@ Text Domain: simple-pest-child
     text-align: center;
     border-radius: 4px;
 }
+
+/* ========================================
+   Simple Pest Supplies - Resources & Support
+   ======================================== */
+
+   .sps-resources-section {
+    background-color: #F5F5F5 !important;
+    text-align: center;
+}
+
+/* Resource card layout */
+.sps-resources-grid {
+    max-width: 1200px;
+    margin-inline: auto;
+    align-items: stretch !important;
+}
+
+.sps-resources-grid > .wp-block-column {
+    display: flex;
+}
+
+/* Individual resource cards */
+.sps-resource-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #FFFFFF !important;
+    border: 1px solid #E2E2E2;
+    border-radius: 8px;
+    padding: 32px 24px;
+    text-align: center;
+    transition: box-shadow 0.2s ease;
+}
+
+.sps-resource-card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Center the SVG icons */
+.sps-resource-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+    background-color: #E9EEE5;
+    color: #416722;
+    border-radius: 50%;
+}
+
+.sps-resource-icon svg {
+    display: block;
+    width: 32px;
+    height: 32px;
+    margin: 0;
+}
+
+/* Card headings */
+.sps-resource-card h3 {
+    font-family: var(--sps-font-heading);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--sps-dark);
+    text-align: center;
+    margin: 0 0 12px;
+}
+
+/* Card descriptions */
+.sps-resource-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #454545;
+    text-align: center;
+}
+
+/* Align links at the bottom */
+.sps-resource-card > p:last-child {
+    margin-top: auto;
+    margin-bottom: 0;
+    padding-top: 16px;
+}
+
+/* Resource links */
+.sps-resource-card a {
+    color: #416722;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.sps-resource-card a:hover {
+    color: #292929;
+    text-decoration: underline;
+}
+
+/* Tablet */
+@media (max-width: 999px) {
+    .sps-resource-card {
+        padding: 24px 20px;
+    }
+
+    .sps-resource-card h3 {
+        font-size: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 689px) {
+    .sps-resources-section {
+        padding-top: 40px !important;
+        padding-bottom: 40px !important;
+    }
+
+    .sps-resources-grid {
+        gap: 16px !important;
+    }
+
+    .sps-resource-card {
+        padding: 24px 20px;
+    }
+}
+
+/* Resource cards - spacing refinements */
+
+.sps-resource-card {
+    gap: 0 !important;
+    justify-content: flex-start !important;
+}
+
+.sps-resource-card .sps-resource-icon {
+    margin: 0 auto 24px !important;
+}
+
+.sps-resource-card h3 {
+    margin: 0 0 16px !important;
+}
+
+.sps-resource-card p {
+    margin: 0 !important;
+}
+
+.sps-resource-card > p:last-child {
+    margin-top: auto !important;
+    padding-top: 24px;
+}

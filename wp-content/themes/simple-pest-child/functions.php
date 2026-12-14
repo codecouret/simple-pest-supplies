@@ -303,3 +303,69 @@ add_shortcode(
     'sps_product_categories',
     'sps_product_categories_shortcode'
 );
+
+/**
+ * Simple Pest Supplies - Resource card icons.
+ */
+function sps_resource_icon_shortcode( $atts ) {
+
+    $atts = shortcode_atts(
+        array(
+            'type' => 'resources',
+        ),
+        $atts,
+        'sps_resource_icon'
+    );
+
+    $icons = array(
+
+        'resources' => '
+            <path d="M14 2H6a2 2 0 0 0-2 2v16
+                a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/>
+            <path d="M14 2v6h6"/>
+            <path d="M8 13h8"/>
+            <path d="M8 17h8"/>
+        ',
+
+        'support' => '
+            <path d="M3 14v-3a9 9 0 0 1 18 0v3"/>
+            <rect x="3" y="11" width="4" height="7" rx="2"/>
+            <rect x="17" y="11" width="4" height="7" rx="2"/>
+            <path d="M21 17v1a4 4 0 0 1-4 4h-5"/>
+        ',
+
+        'account' => '
+            <rect x="3" y="7" width="18" height="14" rx="2"/>
+            <path d="M8 7V5a2 2 0 0 1 2-2h4
+                a2 2 0 0 1 2 2v2"/>
+            <path d="M3 13h18"/>
+            <path d="M10 13v2h4v-2"/>
+        ',
+    );
+
+    $type = sanitize_key( $atts['type'] );
+
+    if ( ! isset( $icons[ $type ] ) ) {
+        return '';
+    }
+
+    return '<span class="sps-resource-icon" aria-hidden="true">
+        <svg
+            width="32"
+            height="32"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            focusable="false">'
+            . $icons[ $type ] .
+        '</svg>
+    </span>';
+}
+
+add_shortcode(
+    'sps_resource_icon',
+    'sps_resource_icon_shortcode'
+);
