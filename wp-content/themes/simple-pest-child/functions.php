@@ -369,3 +369,119 @@ add_shortcode(
     'sps_resource_icon',
     'sps_resource_icon_shortcode'
 );
+/**
+ * Simple Pest Supplies
+ * Reusable footer contact icons.
+ */
+function sps_footer_icon_shortcode( $atts ) {
+
+    $atts = shortcode_atts(
+        array(
+            'type' => 'location',
+        ),
+        $atts,
+        'sps_footer_icon'
+    );
+
+    $icons = array(
+
+        'location' => '
+            <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>',
+
+        'phone' => '
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+            19.79 19.79 0 0 1-8.63-3.07
+            19.5 19.5 0 0 1-6-6
+            19.79 19.79 0 0 1-3.07-8.67
+            A2 2 0 0 1 4.11 2h3
+            a2 2 0 0 1 2 1.72
+            c.13.96.36 1.9.69 2.81
+            a2 2 0 0 1-.45 2.11L8.09 9.91
+            a16 16 0 0 0 6 6l1.27-1.26
+            a2 2 0 0 1 2.11-.45
+            c.91.33 1.85.56 2.81.69
+            A2 2 0 0 1 22 16.92Z"/>',
+
+        'email' => '
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m2 6 10 7L22 6"/>',
+
+        'hours' => '
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 6v6l4 2"/>',
+    );
+
+    $type = sanitize_key( $atts['type'] );
+
+    if ( ! isset( $icons[ $type ] ) ) {
+        return '';
+    }
+
+    return '<span class="sps-footer-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="18"
+             height="18"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.7"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             focusable="false">'
+             . $icons[ $type ] .
+        '</svg>
+    </span>';
+}
+
+add_shortcode(
+    'sps_footer_icon',
+    'sps_footer_icon_shortcode'
+);
+
+/**
+ * Simple Pest Supplies
+ * Complete footer contact information section.
+ */
+function sps_footer_contact_shortcode() {
+
+    $contacts = array(
+        'location' => 'New York',
+        'phone'    => 'Business phone',
+        'email'    => 'Business email',
+        'hours'    => 'Business hours',
+    );
+
+    ob_start();
+    ?>
+
+    <div class="sps-footer-contact">
+
+        <?php foreach ( $contacts as $type => $label ) : ?>
+
+            <div class="sps-footer-contact-row">
+
+                <?php
+                echo sps_footer_icon_shortcode(
+                    array( 'type' => $type )
+                );
+                ?>
+
+                <span class="sps-footer-contact-text">
+                    <?php echo esc_html( $label ); ?>
+                </span>
+
+            </div>
+
+        <?php endforeach; ?>
+
+    </div>
+
+    <?php
+    return ob_get_clean();
+}
+
+add_shortcode(
+    'sps_footer_contact',
+    'sps_footer_contact_shortcode'
+);

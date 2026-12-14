@@ -724,3 +724,188 @@ Text Domain: simple-pest-child
     margin-top: auto !important;
     padding-top: 24px;
 }
+
+/* ========================================
+   Simple Pest Supplies - Footer Branding
+   ======================================== */
+
+.sps-footer-logo {
+    width: 150px;
+    max-width: 100%;
+    margin: 0 !important;
+}
+
+.sps-footer-logo a {
+    display: block;
+}
+
+.sps-footer-logo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+}
+
+.sps-footer-slogan {
+    font-family: var(--sps-font-body);
+    font-size: 16px;
+    font-weight: 600;
+    color: #FFFFFF !important;
+    line-height: 1.5;
+    text-align: left;
+    margin: 0 0 12px !important;
+}
+
+.sps-footer-description {
+    font-family: var(--sps-font-body);
+    font-size: 14px;
+    font-weight: 400;
+    color: #D5D5D5 !important;
+    line-height: 1.7;
+    text-align: left;
+    margin: 0 !important;
+}
+/* Simple Pest Supplies - Footer Headings */
+
+.sps-footer-heading {
+    font-family: var(--sps-font-heading);
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF !important;
+    text-align: left;
+    line-height: 1.4;
+    margin: 0 0 20px !important;
+}
+
+/* Simple Pest Supplies - Footer Heading Accents */
+
+.sps-footer-heading::after {
+    content: "";
+    display: block;
+    width: 32px;
+    height: 3px;
+    background-color: var(--sps-primary);
+    border-radius: 2px;
+    margin-top: 12px;
+}
+
+/* ========================================
+   Footer Contact Information
+======================================== */
+
+.sps-footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0 !important;
+    padding: 0;
+}
+
+.sps-footer-contact-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 !important;
+    font-family: var(--sps-font-body);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #D5D5D5;
+    overflow-wrap: anywhere;
+}
+
+/* Contact icons */
+
+.sps-footer-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    color: #8AB65C;
+}
+
+.sps-footer-icon svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+}
+
+/* Contact links */
+
+.sps-footer-contact-row a {
+    color: #D5D5D5;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.sps-footer-contact-row a:hover {
+    color: #8AB65C;
+    text-decoration: underline;
+}
+
+.sps-footer-contact-row a:focus-visible {
+    outline: 2px solid #8AB65C;
+    outline-offset: 4px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 689px) {
+
+    .sps-footer-contact {
+        gap: 14px;
+    }
+
+    .sps-footer-contact-row {
+        font-size: 14px;
+        gap: 10px;
+    }
+
+}
+
+/* Footer contact alignment refinement */
+
+.sps-footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 16px !important;
+    width: 100%;
+}
+
+.sps-footer-contact-row {
+    display: grid !important;
+    grid-template-columns: 24px minmax(0, 1fr);
+    align-items: center !important;
+    column-gap: 16px !important;
+    min-height: 24px;
+    text-align: left !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.sps-footer-contact-row .sps-footer-icon {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.sps-footer-contact-row .sps-footer-icon svg {
+    display: block;
+    width: 20px;
+    height: 20px;
+    margin: 0 !important;
+}
+
+.sps-footer-contact-row > span:not(.sps-footer-icon) {
+    display: block;
+    line-height: 1.6;
+    margin: 0 !important;
+    padding: 0 !important;
+}
