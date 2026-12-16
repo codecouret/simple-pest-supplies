@@ -998,3 +998,194 @@ Text Domain: simple-pest-child
        outline: 2px solid #292929;
        outline-offset: 4px;
    }
+
+   /* =========================================
+   ABOUT PAGE - WHO WE ARE SECTION
+   ========================================= */
+
+/* =========================================
+   ABOUT PAGE - WHO WE ARE SECTION
+   ========================================= */
+
+   .sps-who-we-are {
+    background-color: #FFFFFF;
+    padding: 80px 24px;
+}
+
+/* Parent columns */
+
+.sps-who-we-are-columns {
+    width: calc(100% - 48px) !important;
+    max-width: 1200px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    align-items: stretch !important;
+    gap: 48px;
+    box-sizing: border-box;
+}
+
+/* Image column */
+
+.sps-who-we-are-columns > .wp-block-column:first-child {
+    position: relative;
+    display: flex;
+    align-self: stretch !important;
+    min-width: 0;
+    padding: 0;
+}
+
+/* Image container */
+
+.sps-who-we-are-columns > .wp-block-column:first-child > .wp-block-image {
+    position: relative;
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 1;
+    margin: 0 !important;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+/* Full column image coverage */
+
+.sps-who-we-are-columns > .wp-block-column:first-child > .wp-block-image img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+}
+
+/* Tablet layout */
+
+@media (max-width: 999px) {
+    .sps-who-we-are {
+        padding: 56px 24px;
+    }
+
+    .sps-who-we-are-columns {
+        gap: 32px;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 781px) {
+    .sps-who-we-are {
+        padding: 40px 20px;
+    }
+
+    .sps-who-we-are-columns {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .sps-who-we-are-columns > .wp-block-column:first-child > .wp-block-image {
+        aspect-ratio: 4 / 3;
+    }
+}
+/* Who We Are - Company information */
+
+.sps-who-we-are-columns > .wp-block-column:last-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    min-width: 0;
+}
+
+.sps-who-we-are-columns > .wp-block-column:last-child > * {
+    margin-block: 0 !important;
+}
+
+/* Section label */
+
+.sps-who-we-are-columns > .wp-block-column:last-child > p:first-child {
+    font-family: var(--sps-font-body);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #416722;
+}
+
+/* Heading */
+
+.sps-who-we-are h2 {
+    font-family: var(--sps-font-heading);
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--sps-dark);
+}
+
+/* Paragraphs */
+
+.sps-who-we-are p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #454545;
+}
+
+/* Green separator */
+
+.sps-who-we-are .wp-block-separator {
+    width: 50px !important;
+    height: 3px;
+    border: 0;
+    background-color: var(--sps-primary);
+    margin-left: 0 !important;
+    margin-right: auto !important;
+    align-self: flex-start;
+}
+
+/* Benefits list */
+
+.sps-who-we-are .wp-block-list {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.sps-who-we-are .wp-block-list li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 12px;
+    list-style: none !important;
+    font-size: 16px;
+}
+
+.sps-who-we-are .wp-block-list li::marker {
+    content: "";
+}
+
+.sps-who-we-are .wp-block-list li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #416722;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Responsive typography */
+
+@media (max-width: 999px) {
+    .sps-who-we-are h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 781px) {
+    .sps-who-we-are h2 {
+        font-size: 28px;
+    }
+
+    .sps-who-we-are-columns > .wp-block-column:last-child {
+        gap: 16px;
+    }
+}
