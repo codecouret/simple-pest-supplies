@@ -485,3 +485,62 @@ add_shortcode(
     'sps_footer_contact',
     'sps_footer_contact_shortcode'
 );
+/* ABOUT PAGE - CORE VALUES ICONS */
+
+function sps_value_icon_shortcode( $atts ) {
+
+    $atts = shortcode_atts(
+        array(
+            'type' => 'quality',
+        ),
+        $atts,
+        'sps_value_icon'
+    );
+
+    $type = sanitize_key( $atts['type'] );
+
+    $icons = array(
+
+        'quality' => '
+            <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+            <path d="m9 12 2 2 4-4"/>
+        ',
+
+        'commitment' => '
+            <path d="m11 17 2 2a1 1 0 1 0 3-3"/>
+            <path d="m14 14 3 3a1 1 0 1 0 3-3l-5-5a3 3 0 0 0-4 0l-1 1a1 1 0 1 1-2-2l3-3a5 5 0 0 1 6-1l1 1"/>
+            <path d="m18 3 4 4-3 5"/>
+            <path d="m2 7 4-4 3 3"/>
+            <path d="m2 7 3 6 5 5a1 1 0 1 0 3-3"/>
+        ',
+
+        'success' => '
+            <path d="m3 17 6-6 4 4 8-8"/>
+            <path d="M15 7h6v6"/>
+        ',
+
+    );
+
+    if ( ! isset( $icons[ $type ] ) ) {
+        return '';
+    }
+
+    return '<span class="sps-value-icon" aria-hidden="true">
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            focusable="false">
+            ' . $icons[ $type ] . '
+        </svg>
+    </span>';
+}
+
+add_shortcode(
+    'sps_value_icon',
+    'sps_value_icon_shortcode'
+);

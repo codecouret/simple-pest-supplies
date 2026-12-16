@@ -1189,3 +1189,497 @@ Text Domain: simple-pest-child
         gap: 16px;
     }
 }
+
+/* ABOUT PAGE - OUR MISSION SECTION */
+
+.sps-mission-section {
+    background-color: #E9EEE5 !important;
+    padding: 64px 24px !important;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.sps-mission-section > p,
+.sps-mission-section > h2 {
+    max-width: 800px;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.sps-mission-section > p:first-child {
+    font-family: var(--sps-font-body);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #416722;
+    margin-bottom: 12px !important;
+}
+
+.sps-mission-section > h2 {
+    font-family: var(--sps-font-heading);
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 12px !important;
+    margin-bottom: 20px !important;
+}
+
+.sps-mission-section > .wp-block-separator {
+    width: 60px !important;
+    height: 3px;
+    border: 0;
+    background-color: #56852D;
+    margin: 20px auto !important;
+}
+
+.sps-mission-section > p:not(:first-child) {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #454545;
+    margin-top: 16px !important;
+    margin-bottom: 16px !important;
+}
+
+/* Responsive layout */
+
+@media (max-width: 999px) {
+    .sps-mission-section {
+        padding: 56px 24px !important;
+    }
+
+    .sps-mission-section > h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 781px) {
+    .sps-mission-section {
+        padding: 40px 20px !important;
+    }
+
+    .sps-mission-section > h2 {
+        font-size: 28px;
+    }
+
+    .sps-mission-section > p:not(:first-child) {
+        font-size: 16px;
+    }
+}
+/* ABOUT PAGE - CORE VALUES ICONS */
+
+.sps-value-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 20px;
+    background-color: #E9EEE5;
+    color: #416722;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.sps-value-icon svg {
+    display: block;
+    width: 34px;
+    height: 34px;
+}
+.sps-value-card {
+    background-color: #FFFFFF;
+    border: 1px solid #B8C9AA;
+    border-radius: 8px;
+}
+/* =========================================
+   ABOUT PAGE - MISSION AND CORE VALUES
+========================================= */
+
+.sps-mission-section {
+    background-color: #E9EEE5 !important;
+    padding: 64px 24px !important;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Reset excessive WordPress block spacing */
+
+.sps-mission-section > * {
+    margin-block: 0 !important;
+}
+
+/* Section label */
+
+.sps-mission-section > p:first-child {
+    font-family: var(--sps-font-body);
+    font-size: 14px !important;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #416722;
+    margin-bottom: 12px !important;
+}
+
+/* Main heading */
+
+.sps-mission-section > h2 {
+    font-family: var(--sps-font-heading);
+    font-size: 36px !important;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #292929;
+    margin-bottom: 20px !important;
+}
+
+/* Green separator */
+
+.sps-mission-section > .wp-block-separator {
+    width: 60px !important;
+    height: 3px !important;
+    border: 0;
+    background-color: #56852D;
+    margin: 0 auto 24px !important;
+}
+
+/* Mission paragraphs */
+
+.sps-mission-section > p:not(:first-child) {
+    max-width: 800px !important;
+    margin: 0 auto 16px !important;
+    padding: 0 !important;
+    font-family: var(--sps-font-body);
+    font-size: 18px !important;
+    line-height: 1.7;
+    color: #454545;
+}
+
+/* Core Values columns */
+
+.sps-mission-section .sps-values-grid {
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin: 32px auto 0 !important;
+    gap: 24px !important;
+    align-items: stretch !important;
+    box-sizing: border-box;
+}
+
+.sps-values-grid > .wp-block-column {
+    display: flex;
+    align-self: stretch !important;
+    min-width: 0;
+}
+
+/* Individual value cards */
+
+.sps-values-grid .sps-value-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    width: 100%;
+    padding: 32px 24px !important;
+    background-color: #FFFFFF;
+    border: 1px solid #B8C9AA !important;
+    border-radius: 8px;
+    box-sizing: border-box;
+    gap: 16px !important;
+}
+
+/* Reset internal card spacing */
+
+.sps-value-card > * {
+    margin: 0 !important;
+}
+
+/* Card icons */
+
+.sps-value-card .sps-value-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto !important;
+}
+
+/* Card headings */
+
+.sps-value-card h3 {
+    font-family: var(--sps-font-heading);
+    font-size: 22px !important;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #292929;
+    text-align: center;
+}
+
+/* Card descriptions */
+
+.sps-value-card p {
+    font-family: var(--sps-font-body);
+    font-size: 16px !important;
+    line-height: 1.6;
+    color: #454545;
+    text-align: center;
+}
+
+/* Decorative green line */
+
+.sps-value-card::after {
+    content: "";
+    display: block;
+    width: 32px;
+    height: 3px;
+    background-color: #56852D;
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 999px) {
+    .sps-mission-section {
+        padding: 56px 24px !important;
+    }
+
+    .sps-mission-section > h2 {
+        font-size: 32px !important;
+    }
+
+    .sps-values-grid .sps-value-card {
+        padding: 24px 20px !important;
+    }
+
+    .sps-value-card h3 {
+        font-size: 20px !important;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 781px) {
+    .sps-mission-section {
+        padding: 40px 20px !important;
+    }
+
+    .sps-mission-section > h2 {
+        font-size: 28px !important;
+    }
+
+    .sps-mission-section > p:not(:first-child) {
+        font-size: 16px !important;
+    }
+
+    .sps-mission-section .sps-values-grid {
+        flex-direction: column;
+        gap: 16px !important;
+        margin-top: 24px !important;
+    }
+
+    .sps-values-grid > .wp-block-column {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   ABOUT PAGE - CALL TO ACTION
+========================================= */
+
+.sps-about-cta {
+    background-color: #416722 !important;
+    padding: 64px 24px !important;
+    color: #FFFFFF;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Reset WordPress block spacing */
+
+.sps-about-cta > * {
+    margin-block: 0 !important;
+}
+
+/* Section label */
+
+.sps-about-cta > p:first-child {
+    font-family: var(--sps-font-body);
+    font-size: 14px !important;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #FFFFFF;
+    margin-bottom: 12px !important;
+}
+
+/* Main heading */
+
+.sps-about-cta > h2 {
+    font-family: var(--sps-font-heading);
+    font-size: 36px !important;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #FFFFFF !important;
+    margin-bottom: 20px !important;
+}
+
+/* White separator */
+
+.sps-about-cta > .wp-block-separator {
+    width: 60px !important;
+    height: 3px !important;
+    border: 0;
+    background-color: #FFFFFF;
+    margin: 0 auto 24px !important;
+}
+
+/* Description */
+
+.sps-about-cta > p:not(:first-child) {
+    max-width: 720px !important;
+    margin: 0 auto !important;
+    font-family: var(--sps-font-body);
+    font-size: 18px !important;
+    line-height: 1.7;
+    color: #FFFFFF;
+}
+
+/* Button container */
+
+.sps-about-cta .wp-block-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px !important;
+    margin-top: 28px !important;
+}
+
+/* Shared button dimensions */
+
+.sps-about-cta .wp-block-button {
+    width: fit-content !important;
+    max-width: 100%;
+    flex: 0 0 auto;
+}
+
+.sps-about-cta .wp-block-button__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto !important;
+    min-height: 48px;
+    padding: 12px 28px !important;
+    border-radius: 4px !important;
+    font-family: var(--sps-font-body);
+    font-size: 15px !important;
+    font-weight: 600;
+    line-height: 1.5;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+/* Primary button */
+
+.sps-about-cta .sps-cta-primary .wp-block-button__link {
+    background-color: #FFFFFF !important;
+    color: #416722 !important;
+    border: 1px solid #FFFFFF !important;
+}
+
+.sps-about-cta .sps-cta-primary .wp-block-button__link:hover {
+    background-color: #292929 !important;
+    color: #FFFFFF !important;
+    border-color: #292929 !important;
+}
+
+/* Secondary button */
+
+.sps-about-cta .sps-cta-secondary .wp-block-button__link {
+    background-color: transparent !important;
+    color: #FFFFFF !important;
+    border: 1px solid #FFFFFF !important;
+}
+
+.sps-about-cta .sps-cta-secondary .wp-block-button__link:hover {
+    background-color: #FFFFFF !important;
+    color: #416722 !important;
+}
+
+/* Keyboard accessibility */
+
+.sps-about-cta .wp-block-button__link:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 4px;
+}
+
+/* Tablet */
+
+@media (max-width: 999px) {
+    .sps-about-cta {
+        padding: 56px 24px !important;
+    }
+
+    .sps-about-cta > h2 {
+        font-size: 32px !important;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 781px) {
+    .sps-about-cta {
+        padding: 40px 20px !important;
+    }
+
+    .sps-about-cta > h2 {
+        font-size: 28px !important;
+    }
+
+    .sps-about-cta > p:not(:first-child) {
+        font-size: 16px !important;
+    }
+
+    .sps-about-cta .wp-block-buttons {
+        gap: 12px !important;
+        margin-top: 24px !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sps-about-cta .wp-block-button__link {
+        transition: none;
+    }
+}
+
+/* =========================================
+   ABOUT PAGE - CONTENT SPACING CORRECTION
+========================================= */
+
+body.page-id-24 .site-main > .ct-container-full {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* =========================================
+   HOMEPAGE - RESPONSIVE RESOURCE CARDS
+========================================= */
+
+@media (max-width: 781px) {
+
+    .sps-resources-section .sps-resources-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+        gap: 20px !important;
+    }
+
+    .sps-resources-grid > .wp-block-column {
+        flex: 0 0 auto !important;
+        flex-basis: auto !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0;
+    }
+
+    .sps-resources-grid .sps-resource-card {
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+}
