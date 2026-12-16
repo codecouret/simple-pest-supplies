@@ -909,3 +909,92 @@ Text Domain: simple-pest-child
     margin: 0 !important;
     padding: 0 !important;
 }
+
+/* About Us hero - button hover effects */
+
+.sps-about-hero .wp-block-button__link {
+    transition: background-color 0.25s ease,
+                color 0.25s ease,
+                border-color 0.25s ease;
+}
+
+/* Shop Products button */
+
+.sps-about-hero .wp-block-button:not(.is-style-outline)
+.wp-block-button__link:hover {
+    background-color: #292929 !important;
+    color: #FFFFFF !important;
+}
+
+/* Contact Us button */
+
+.sps-about-hero .is-style-outline
+.wp-block-button__link:hover {
+    background-color: #416722 !important;
+    color: #FFFFFF !important;
+    border-color: #416722 !important;
+}
+
+/* =========================================
+   SPS - GLOBAL CONTENT BUTTON SYSTEM
+   ========================================= */
+
+   .sps-button-primary,
+   .sps-button-secondary {
+       width: fit-content !important;
+       max-width: 100%;
+       flex: 0 0 auto !important;
+   }
+   
+   .sps-button-primary .wp-block-button__link,
+   .sps-button-secondary .wp-block-button__link {
+       display: inline-flex;
+       align-items: center;
+       justify-content: center;
+       width: auto !important;
+       min-height: 48px;
+       padding: 12px 28px !important;
+       border-radius: 4px !important;
+       font-family: var(--sps-font-body);
+       font-size: 15px;
+       font-weight: 600;
+       line-height: 1.5;
+       text-decoration: none;
+       box-sizing: border-box;
+       transition: background-color 0.25s ease,
+                   color 0.25s ease,
+                   border-color 0.25s ease;
+   }
+   
+   /* Primary button */
+   
+   .sps-button-primary .wp-block-button__link {
+       background-color: #416722 !important;
+       color: #FFFFFF !important;
+       border: 1px solid #416722 !important;
+   }
+   
+   .sps-button-primary .wp-block-button__link:hover {
+       background-color: #292929 !important;
+       color: #FFFFFF !important;
+       border-color: #292929 !important;
+   }
+   
+   /* Secondary button - hover and keyboard focus */
+
+.wp-block-button.sps-button-secondary
+.wp-block-button__link:hover,
+.wp-block-button.sps-button-secondary
+.wp-block-button__link:focus-visible {
+    background-color: #416722 !important;
+    color: #FFFFFF !important;
+    border-color: #416722 !important;
+}
+   
+   /* Keyboard accessibility */
+   
+   .sps-button-primary .wp-block-button__link:focus-visible,
+   .sps-button-secondary .wp-block-button__link:focus-visible {
+       outline: 2px solid #292929;
+       outline-offset: 4px;
+   }
