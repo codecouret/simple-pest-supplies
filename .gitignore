@@ -5,6 +5,9 @@
 # Repository documentation
 !/.gitignore
 !/README.md
+!/PROJECT_MASTER_PLAN.md
+!/PROJECT_HANDOFF.md
+!/CHANGELOG.md
 
 # Allow custom development folders
 !/wp-content/
