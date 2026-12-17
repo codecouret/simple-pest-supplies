@@ -544,3 +544,77 @@ add_shortcode(
     'sps_value_icon',
     'sps_value_icon_shortcode'
 );
+/* =========================================
+   CONTACT PAGE - BUSINESS INFORMATION
+========================================= */
+
+function sps_contact_information_shortcode() {
+
+    $items = array(
+        array(
+            'icon'  => 'phone',
+            'title' => 'Call Us',
+            'value' => 'Business phone',
+        ),
+        array(
+            'icon'  => 'email',
+            'title' => 'Email Us',
+            'value' => 'Business email',
+        ),
+        array(
+            'icon'  => 'location',
+            'title' => 'Location',
+            'value' => 'New York',
+        ),
+        array(
+            'icon'  => 'hours',
+            'title' => 'Business Hours',
+            'value' => 'Hours to be confirmed',
+        ),
+    );
+
+    ob_start();
+    ?>
+
+    <div class="sps-contact-information">
+
+        <?php foreach ( $items as $item ) : ?>
+
+            <div class="sps-contact-info-row">
+
+                <div class="sps-contact-info-icon">
+                    <?php
+                    echo do_shortcode(
+                        '[sps_footer_icon type="' .
+                        esc_attr( $item['icon'] ) .
+                        '"]'
+                    );
+                    ?>
+                </div>
+
+                <div class="sps-contact-info-content">
+
+                    <h3>
+                        <?php echo esc_html( $item['title'] ); ?>
+                    </h3>
+
+                    <p>
+                        <?php echo esc_html( $item['value'] ); ?>
+                    </p>
+
+                </div>
+
+            </div>
+
+        <?php endforeach; ?>
+
+    </div>
+
+    <?php
+    return ob_get_clean();
+}
+
+add_shortcode(
+    'sps_contact_information',
+    'sps_contact_information_shortcode'
+);

@@ -18,6 +18,11 @@
 /wp-content/plugins/*
 !/wp-content/plugins/simple-pest-custom/
 
+# Allow custom mandatory safety plugin
+!/wp-content/mu-plugins/
+/wp-content/mu-plugins/*
+!/wp-content/mu-plugins/sps-email-safety.php
+
 # Protect sensitive information
 wp-config.php
 .env

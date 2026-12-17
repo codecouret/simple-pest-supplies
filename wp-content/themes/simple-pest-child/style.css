@@ -1683,3 +1683,483 @@ body.page-id-24 .site-main > .ct-container-full {
         box-sizing: border-box;
     }
 }
+
+/* =========================================
+   CONTACT PAGE - HERO SECTION
+========================================= */
+
+.sps-contact-hero {
+    background-color: #E9EEE5 !important;
+    padding: 64px 24px !important;
+    text-align: center;
+    box-sizing: border-box;
+    margin: 0 !important;
+}
+
+/* Reset block spacing */
+
+.sps-contact-hero > * {
+    margin-block: 0 !important;
+}
+
+/* Section label */
+
+.sps-contact-hero > p:first-child {
+    font-family: var(--sps-font-body);
+    font-size: 20px !important;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #416722;
+    margin-bottom: 12px !important;
+}
+
+/* Main heading */
+
+.sps-contact-hero > h1 {
+    font-family: var(--sps-font-heading);
+    font-size: 48px !important;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #292929;
+    margin-bottom: 20px !important;
+}
+
+/* Green separator */
+
+.sps-contact-hero > .wp-block-separator {
+    width: 80px !important;
+    height: 3px !important;
+    border: 0;
+    background-color: #56852D;
+    margin: 0 auto 24px !important;
+}
+
+/* Description */
+
+.sps-contact-hero > p:not(:first-child) {
+    max-width: 720px !important;
+    margin: 0 auto !important;
+    font-family: var(--sps-font-body);
+    font-size: 25px !important;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #454545;
+}
+
+/* Tablet */
+
+@media (max-width: 999px) {
+    .sps-contact-hero {
+        padding: 56px 24px !important;
+    }
+
+    .sps-contact-hero > h1 {
+        font-size: 38px !important;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 781px) {
+    .sps-contact-hero {
+        padding: 40px 20px !important;
+    }
+
+    .sps-contact-hero > h1 {
+        font-size: 32px !important;
+    }
+
+    .sps-contact-hero > p:not(:first-child) {
+        font-size: 16px !important;
+    }
+}
+
+/* =========================================
+   CONTACT PAGE - MAIN CONTACT SECTION
+========================================= */
+
+.sps-contact-section {
+    background-color: #FFFFFF !important;
+    padding: 80px 24px !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+}
+
+.sps-contact-columns {
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    gap: 48px !important;
+    align-items: flex-start !important;
+}
+
+.sps-contact-columns > .wp-block-column {
+    min-width: 0;
+}
+
+/* Left column introductory content */
+
+.sps-contact-columns > .wp-block-column:first-child > * {
+    margin-block: 0 !important;
+}
+
+.sps-contact-columns > .wp-block-column:first-child > p:first-child {
+    font-family: var(--sps-font-body);
+    font-size: 14px !important;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #416722 !important;
+    margin-bottom: 12px !important;
+}
+
+.sps-contact-columns > .wp-block-column:first-child > h2 {
+    font-family: var(--sps-font-heading);
+    font-size: 36px !important;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #292929;
+    margin-bottom: 20px !important;
+}
+
+.sps-contact-columns > .wp-block-column:first-child > .wp-block-separator {
+    width: 60px !important;
+    height: 3px !important;
+    border: 0;
+    background-color: #56852D;
+    margin: 0 auto 24px 0 !important;
+}
+
+.sps-contact-columns > .wp-block-column:first-child > p:not(:first-child) {
+    font-family: var(--sps-font-body);
+    font-size: 16px !important;
+    line-height: 1.7;
+    color: #454545 !important;
+}
+
+/* Contact information rows */
+
+.sps-contact-information {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 32px !important;
+}
+
+.sps-contact-info-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.sps-contact-info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    flex: 0 0 52px;
+    background-color: #E9EEE5;
+    border-radius: 50%;
+    color: #416722;
+}
+
+.sps-contact-info-icon svg {
+    display: block;
+    width: 24px !important;
+    height: 24px !important;
+    color: #416722 !important;
+    stroke: currentColor;
+    margin: 0 !important;
+}
+
+.sps-contact-info-content {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.sps-contact-info-content h3 {
+    font-family: var(--sps-font-heading);
+    font-size: 18px !important;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #292929;
+    margin: 0 0 4px !important;
+}
+
+.sps-contact-info-content p {
+    font-family: var(--sps-font-body);
+    font-size: 15px !important;
+    line-height: 1.6;
+    color: #454545;
+    margin: 0 !important;
+}
+
+/* Tablet */
+
+@media (max-width: 999px) {
+
+    .sps-contact-section {
+        padding: 60px 24px !important;
+    }
+
+    .sps-contact-columns {
+        gap: 32px !important;
+    }
+
+    .sps-contact-columns > .wp-block-column:first-child > h2 {
+        font-size: 32px !important;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 781px) {
+
+    .sps-contact-section {
+        padding: 40px 20px !important;
+    }
+
+    .sps-contact-columns {
+        flex-direction: column !important;
+        gap: 32px !important;
+    }
+
+    .sps-contact-columns > .wp-block-column {
+        flex-basis: auto !important;
+        width: 100% !important;
+    }
+
+    .sps-contact-columns > .wp-block-column:first-child > h2 {
+        font-size: 28px !important;
+    }
+
+    .sps-contact-info-icon {
+        width: 48px;
+        height: 48px;
+        flex-basis: 48px;
+    }
+}
+
+/* =========================================
+   CONTACT PAGE - CUSTOMER INQUIRY FORM
+========================================= */
+
+.sps-contact-form-card {
+    background-color: #F5F5F5 !important;
+    border: 1px solid #E2E2E2;
+    border-radius: 8px;
+    padding: 32px !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+}
+
+.sps-contact-form-card > h2 {
+    font-family: var(--sps-font-heading);
+    font-size: 28px !important;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #292929;
+    margin: 0 0 12px !important;
+}
+
+.sps-contact-form-card > p {
+    font-family: var(--sps-font-body);
+    font-size: 16px !important;
+    line-height: 1.7;
+    color: #454545;
+    margin: 0 0 24px !important;
+}
+
+/* Form layout */
+
+.sps-inquiry-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+}
+
+.sps-inquiry-form p {
+    margin: 0 !important;
+}
+
+.sps-inquiry-form label {
+    display: block;
+    font-family: var(--sps-font-body);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #292929;
+}
+
+.sps-inquiry-form .wpcf7-form-control-wrap {
+    display: block;
+    margin-top: 8px;
+}
+
+/* Input fields */
+
+.sps-inquiry-form input[type="text"],
+.sps-inquiry-form input[type="email"],
+.sps-inquiry-form input[type="tel"],
+.sps-inquiry-form select,
+.sps-inquiry-form textarea {
+    display: block;
+    width: 100% !important;
+    max-width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    background-color: #FFFFFF;
+    border: 1px solid #D5D5D5;
+    border-radius: 4px;
+    font-family: var(--sps-font-body);
+    font-size: 16px;
+    font-weight: 400;
+    color: #292929;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.sps-inquiry-form input::placeholder,
+.sps-inquiry-form textarea::placeholder {
+    color: #707070;
+    opacity: 1;
+}
+
+.sps-inquiry-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+/* Input focus */
+
+.sps-inquiry-form input:focus,
+.sps-inquiry-form select:focus,
+.sps-inquiry-form textarea:focus {
+    border-color: #416722;
+    outline: 2px solid #416722;
+    outline-offset: 2px;
+}
+
+/* Submit button */
+
+.sps-inquiry-form input[type="submit"] {
+    display: block;
+    width: 100% !important;
+    min-height: 48px;
+    padding: 14px 28px;
+    background-color: #416722 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #416722;
+    border-radius: 4px;
+    font-family: var(--sps-font-body);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.sps-inquiry-form input[type="submit"]:hover {
+    background-color: #292929 !important;
+    border-color: #292929;
+}
+
+.sps-inquiry-form input[type="submit"]:focus-visible {
+    outline: 2px solid #416722;
+    outline-offset: 3px;
+}
+
+.sps-inquiry-form input[type="submit"]:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* Validation messages */
+
+.sps-inquiry-form .wpcf7-not-valid {
+    border-color: #B42318 !important;
+}
+
+.sps-inquiry-form .wpcf7-not-valid-tip {
+    font-size: 13px;
+    font-weight: 400;
+    color: #B42318;
+    margin-top: 6px;
+}
+
+.sps-contact-form-card .wpcf7-response-output {
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 12px 16px !important;
+    margin: 20px 0 0 !important;
+    border-radius: 4px;
+}
+
+/* Tablet */
+
+@media (max-width: 999px) {
+
+    .sps-contact-form-card {
+        padding: 24px !important;
+    }
+
+    .sps-contact-form-card > h2 {
+        font-size: 26px !important;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 781px) {
+
+    .sps-contact-form-card {
+        padding: 20px !important;
+    }
+
+    .sps-contact-form-card > h2 {
+        font-size: 24px !important;
+    }
+
+    .sps-inquiry-form {
+        gap: 16px;
+    }
+}
+
+/* =========================================
+   CONTACT FORM - PRIVACY ACKNOWLEDGMENT
+========================================= */
+
+.sps-form-privacy {
+    margin: 4px 0;
+}
+
+.sps-form-privacy .wpcf7-list-item {
+    margin: 0 !important;
+}
+
+.sps-form-privacy label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #454545;
+    cursor: pointer;
+}
+
+.sps-form-privacy input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    margin-top: 3px;
+    accent-color: #416722;
+    cursor: pointer;
+}
+
+.sps-inquiry-form input[type="submit"]:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
