@@ -2163,3 +2163,408 @@ body.page-id-24 .site-main > .ct-container-full {
     opacity: 0.5;
     cursor: not-allowed;
 }
+
+/* ==================================================
+   CONTACT PAGE - CUSTOMER SUPPORT SECTION
+   ================================================== */
+
+   .sps-contact-support {
+    padding: 80px 24px;
+    margin: 0;
+    background-color: #E9EEE5;
+    text-align: center;
+}
+
+/* Section label */
+
+.sps-contact-support > p:first-child {
+    font-family: var(--sps-font-body);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #416722;
+    margin: 0 0 12px;
+}
+
+/* Section heading */
+
+.sps-contact-support > h2 {
+    font-family: var(--sps-font-heading);
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #292929;
+    margin: 0 0 20px;
+}
+
+/* Section separator */
+
+.sps-contact-support > .wp-block-separator {
+    width: 60px;
+    height: 3px;
+    border: 0;
+    background-color: #56852D;
+    margin: 0 auto 24px;
+}
+
+/* Section introduction */
+
+.sps-contact-support > p:not(:first-child) {
+    max-width: 720px;
+    margin: 0 auto;
+    font-family: var(--sps-font-body);
+    font-size: 16px;
+    line-height: 1.7;
+    color: #454545;
+}
+
+/* Support card grid */
+
+.sps-contact-support .sps-contact-support-grid {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto 0;
+    gap: 24px;
+    align-items: stretch;
+}
+
+/* Equal-height columns */
+
+.sps-contact-support-grid > .wp-block-column {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+/* Individual support cards */
+
+.sps-contact-support-grid .sps-contact-support-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 32px 24px;
+    margin: 0;
+    background-color: #FFFFFF;
+    border: 1px solid #B8C9AA;
+    border-radius: 8px;
+    text-align: center;
+    gap: 16px;
+}
+
+/* Remove unnecessary shortcode spacing */
+
+.sps-contact-support-card > .wp-block-shortcode {
+    margin: 0;
+}
+
+/* Support icon circle */
+
+.sps-contact-support-card .sps-support-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #E9EEE5;
+    color: #416722;
+}
+
+.sps-contact-support-card .sps-support-icon svg {
+    display: block;
+    width: 28px;
+    height: 28px;
+}
+
+/* Card headings */
+
+.sps-contact-support-card h3 {
+    font-family: var(--sps-font-heading);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #292929;
+    margin: 0;
+}
+
+/* Card descriptions */
+
+.sps-contact-support-card p {
+    font-family: var(--sps-font-body);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #454545;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+/* Tablet */
+
+@media (min-width: 782px) and (max-width: 1024px) {
+
+    .sps-contact-support {
+        padding: 64px 24px;
+    }
+
+    .sps-contact-support > h2 {
+        font-size: 32px;
+    }
+
+    .sps-contact-support .sps-contact-support-grid {
+        gap: 16px;
+    }
+
+    .sps-contact-support-grid .sps-contact-support-card {
+        padding: 28px 18px;
+    }
+
+    .sps-contact-support-card h3 {
+        font-size: 18px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 781px) {
+
+    .sps-contact-support {
+        padding: 48px 20px;
+    }
+
+    .sps-contact-support > h2 {
+        font-size: 28px;
+    }
+
+    .sps-contact-support .sps-contact-support-grid {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 32px;
+    }
+
+    .sps-contact-support-grid > .wp-block-column {
+        flex-basis: 100% !important;
+        width: 100%;
+    }
+
+    .sps-contact-support-grid .sps-contact-support-card {
+        padding: 28px 20px;
+    }
+
+    .sps-contact-support-card .sps-support-icon {
+        width: 56px;
+        height: 56px;
+    }
+}
+/* ==================================================
+   SIMPLE PEST SUPPLIES
+   REUSABLE POLICY PAGE SYSTEM
+   ================================================== */
+
+/* Policy hero */
+
+.sps-policy-hero {
+    box-sizing: border-box;
+    background: #E9EEE5;
+    padding: 64px 24px;
+    margin-block: 0;
+    text-align: center;
+}
+
+.sps-policy-hero > p:first-child {
+    font-family: var(--sps-font-body);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #416722;
+    margin: 0 0 16px;
+}
+
+.sps-policy-hero > h1 {
+    font-family: var(--sps-font-heading);
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #292929;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.sps-policy-hero > hr.wp-block-separator {
+    width: 60px;
+    max-width: 60px;
+    height: 3px;
+    border: 0;
+    background: #56852D;
+    opacity: 1;
+    margin: 24px auto;
+}
+
+.sps-policy-hero > p:last-child {
+    max-width: 720px;
+    font-family: var(--sps-font-body);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #454545;
+    margin: 0 auto;
+}
+
+/* Policy content container */
+
+.sps-policy-content {
+    box-sizing: border-box;
+    background: #FFFFFF;
+    padding: 64px 24px;
+    margin-block: 0;
+    font-family: var(--sps-font-body);
+    font-size: 16px;
+    line-height: 1.8;
+    color: #454545;
+    overflow-wrap: anywhere;
+}
+
+.sps-policy-content.wp-block-group > * {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 900px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Policy section headings */
+
+.sps-policy-content h2 {
+    font-family: var(--sps-font-heading);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #292929;
+    margin-top: 40px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #E2E2E2;
+}
+
+.sps-policy-content h3 {
+    font-family: var(--sps-font-heading);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #292929;
+    margin-top: 24px;
+    margin-bottom: 12px;
+}
+
+/* Paragraphs */
+
+.sps-policy-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #454545;
+    margin-bottom: 16px;
+}
+
+/* Lists */
+
+.sps-policy-content ul,
+.sps-policy-content ol {
+    box-sizing: border-box;
+    padding-left: 24px;
+    margin-bottom: 24px;
+}
+
+.sps-policy-content li {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.sps-policy-content li::marker {
+    color: #416722;
+}
+
+/* Policy links */
+
+.sps-policy-content a {
+    color: #416722;
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+}
+
+.sps-policy-content a:hover {
+    color: #292929;
+}
+
+.sps-policy-content a:focus-visible {
+    outline: 2px solid #416722;
+    outline-offset: 4px;
+}
+
+/* Tablet layout */
+
+@media (min-width: 782px) and (max-width: 1024px) {
+
+    .sps-policy-hero {
+        padding: 56px 24px;
+    }
+
+    .sps-policy-hero > h1 {
+        font-size: 38px;
+    }
+
+    .sps-policy-content {
+        padding: 48px 32px;
+    }
+
+    .sps-policy-content h2 {
+        font-size: 24px;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 781px) {
+
+    .sps-policy-hero {
+        padding: 40px 20px;
+    }
+
+    .sps-policy-hero > h1 {
+        font-size: 32px;
+    }
+
+    .sps-policy-hero > p:first-child {
+        font-size: 12px;
+    }
+
+    .sps-policy-hero > p:last-child {
+        font-size: 16px;
+    }
+
+    .sps-policy-content {
+        padding: 40px 20px;
+    }
+
+    .sps-policy-content h2 {
+        font-size: 22px;
+        margin-top: 32px;
+    }
+
+    .sps-policy-content h3 {
+        font-size: 18px;
+    }
+
+    .sps-policy-content ul,
+    .sps-policy-content ol {
+        padding-left: 20px;
+    }
+}

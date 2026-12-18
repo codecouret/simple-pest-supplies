@@ -618,3 +618,76 @@ add_shortcode(
     'sps_contact_information',
     'sps_contact_information_shortcode'
 );
+
+/**
+ * Customer Support SVG icons.
+ *
+ * Usage:
+ * [sps_support_icon type="product"]
+ * [sps_support_icon type="order"]
+ * [sps_support_icon type="account"]
+ */
+function sps_support_icon_shortcode( $atts ) {
+
+    $atts = shortcode_atts(
+        array(
+            'type' => 'product',
+        ),
+        $atts,
+        'sps_support_icon'
+    );
+
+    $type = sanitize_key( $atts['type'] );
+
+    $icons = array(
+
+        // Product package.
+        'product' => '
+            <path d="M12 22 3 17V7l9-5 9 5v10l-9 5Z"/>
+            <path d="m3 7 9 5 9-5"/>
+            <path d="M12 12v10"/>
+            <path d="m7.5 4.5 9 5"/>
+        ',
+
+        // Delivery truck.
+        'order' => '
+            <path d="M1 3h15v13H1z"/>
+            <path d="M16 8h4l3 3v5h-7"/>
+            <circle cx="5.5" cy="18" r="2.5"/>
+            <circle cx="18.5" cy="18" r="2.5"/>
+        ',
+
+        // Business briefcase.
+        'account' => '
+            <rect x="3" y="7" width="18"
+                  height="14" rx="2"/>
+            <path d="M8 7V5a2 2 0 0 1 2-2h4
+                     a2 2 0 0 1 2 2v2"/>
+            <path d="M3 13h18"/>
+            <path d="M10 13v2h4v-2"/>
+        ',
+    );
+
+    if ( ! isset( $icons[ $type ] ) ) {
+        return '';
+    }
+
+    return '<span class="sps-support-icon" aria-hidden="true">'
+        . '<svg xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                focusable="false">'
+        . $icons[ $type ]
+        . '</svg></span>';
+}
+
+add_shortcode(
+    'sps_support_icon',
+    'sps_support_icon_shortcode'
+);

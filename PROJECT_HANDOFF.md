@@ -66,29 +66,138 @@ Contact Form 7 and Cloudflare Turnstile.
 
 ## 4. CURRENT PROJECT STATUS
 
-Development foundation: Complete.
-Branding decisions: Established.
-Website architecture: Complete.
-Homepage: Built and tested.
-About page: Built, final inspection outstanding.
-Contact page: In progress.
-Equipment page: Pending.
-Resources page: Pending.
-Business policies: Pending completion.
-Product catalog: Pending client information.
-Ecommerce configuration: Incomplete.
-Production deployment: Pending.
+Last updated: December 18, 2026.
 
-Formally closed milestones: 3 of 8.
-Formal milestone progress: 37.5 percent.
+### Current Development Status
 
-Including homepage construction: 4 of 8.
-Construction checkpoint: 50 percent.
+- Development foundation: complete.
+- Branding and architecture: established.
+- Homepage construction: complete; final content approval pending.
+- About page: built; remaining final visual checks pending.
+- Contact page local development: complete.
+- Contact support cards: implemented and tested.
+- Business policy draft development: 5 of 5 complete.
+- Policy integration preparation: 4 of 6 checkpoints complete (66.7%).
+- Website construction checkpoint: 50%.
+- Formally closed project milestones: 3 of 8 (37.5%).
+- Next construction milestone: 62.5%.
 
-Contact page tracked progress: 62.5 percent.
+Progress percentages represent development checkpoints,
+not production readiness.
 
-These percentages are milestone counts,
-not production readiness measurements.
+### Business Policy Development
+
+The following five policies have been created as drafts:
+
+1. Privacy Policy.
+2. Terms and Conditions.
+3. Refund and Returns Policy.
+4. Shipping and Delivery Policy.
+5. Restricted Product Purchasing Policy.
+
+All five drafts passed their reported responsive layout checks.
+The reusable policy page CSS system is implemented.
+
+No policy has received final client or legal approval.
+Do not publish unfinished policies.
+
+### Policy Integration Progress
+
+- F.1: Policy inventory and URL verification complete.
+- F.2: WordPress privacy page assignment reported complete.
+- F.3: WooCommerce policy assignments inspected.
+- F.4: Footer policy navigation preparation complete.
+- F.5A: Contact form privacy verification complete.
+- F.5B: WooCommerce Accounts & Privacy inspection pending.
+- F.5C: Checkout policy preparation pending.
+- F.6: Final integration safety verification pending.
+
+Premature policy references were removed from the footer.
+Restore functional policy links after approval and publication.
+
+### Current Code and Safety Verification
+
+- PHP syntax validation passed for functions.php.
+- PHP syntax validation passed for header-search.php.
+- PHP syntax validation passed for sps-email-safety.php.
+- Reusable policy CSS section marker verified.
+- Documentation whitespace issues corrected.
+- CSS end-of-file newline corrected.
+- Git whitespace validation passed.
+- wp-config.php is ignored and untracked.
+- WP_ENVIRONMENT_TYPE remains local.
+- SPS_ALLOW_OUTBOUND_EMAIL remains false.
+- Contact Form 7 skip_mail remains enabled.
+- Development Turnstile test configuration retained.
+
+These checks are not a comprehensive security audit.
+
+### Current Saving and Recovery Checkpoint
+
+Latest observed local HEAD and cached origin/main:
+5e7b0a9.
+
+The previous Contact page changes and current policy
+CSS changes remain uncommitted.
+
+Recovery copies of affected files and Git patches
+were created on December 18, 2026.
+
+Remaining checkpoint requirements:
+
+1. Complete documentation and code review.
+2. Screen changes for sensitive information.
+3. Stage the six intended development files.
+4. Commit and push to GitHub.
+5. Verify local and live remote commit hashes.
+6. Export the complete WordPress database.
+7. Create a full website archive outside the webroot.
+8. Verify archive integrity and backup checksums.
+9. Record the verified checkpoint results.
+
+Do not claim GitHub synchronization or complete
+recovery until verification has passed.
+
+### Additional Outstanding Requirements
+
+- Complete the Equipment and Resources pages.
+- Obtain and verify product labels and Safety Data Sheets (SDS).
+- Verify applicable purchasing and recordkeeping requirements.
+- Add the approved Privacy Policy link to the Contact form.
+- Complete checkout and order workflow testing.
+- Perform an isolated backup restoration test before production launch.
+
+Backup checksum and archive integrity verification do not
+constitute a successful restoration test.
+
+### Exact Website Development Resume Point
+
+Step 13.2F.5B - WooCommerce Accounts & Privacy verification.
+
+After completing the saving and recovery checkpoint:
+
+Open WordPress Dashboard > WooCommerce > Settings >
+Accounts & Privacy.
+
+Inspect the entire page, including:
+
+- Guest checkout.
+- Customer login and registration.
+- Password setup options.
+- Account erasure requests.
+- Registration and checkout privacy notices.
+- Personal data retention settings.
+
+Do not change or save these settings until reviewed.
+
+Mandatory customer accounts are a proposed strategy,
+not an approved client requirement.
+
+Do not enable automatic data deletion until the
+applicable recordkeeping requirements are established.
+
+Do not repeat completed Contact page or policy
+draft construction tasks.
 
 ## 5. LATEST CODE CHECKPOINT
 
@@ -219,95 +328,110 @@ Foundation completion reported by developer.
 
 Do not recreate this section.
 
+
+### Contact Page Completion Checkpoint - 2026-12-17
+
+Customer Support implementation:
+- Three-column layout: 6/6 checks passed.
+- Card content: 6/6 checks passed.
+- Reusable Customer Support SVG shortcode implemented.
+- Product, order and business account icons rendered.
+- SVG runtime verification: 3/3 visible.
+- Responsive CSS verification: 12/12 passed.
+- Final Contact page inspection: 22/22 passed.
+
+Application changes:
+- functions.php: 73 added lines.
+- style.css: 197 added lines.
+- Total: 270 added lines.
+- PHP syntax validation passed.
+- Git diff validation passed.
+- Sensitive file exclusion rules verified.
+
+Contact page local construction and QA are complete.
+As of December 17, the GitHub and recovery checkpoint remained in progress. Outstanding work was carried forward into the December 18 saving and recovery checkpoint.
+
+Production requirements remain outstanding:
+- Actual business contact information.
+- Authenticated email sender and recipient.
+- Production Turnstile credentials.
+- Controlled production email delivery test.
+- Privacy policy and form privacy link.
+
+Local email safety controls must remain enabled.
+No real customer data or live transactions are authorized.
+
 ## 9. EXACT NEXT WEBSITE DEVELOPMENT STEP
 
-Step 12.2E.2
-Build the three Customer Support cards.
+Step 13.2F.5B - WooCommerce Accounts & Privacy verification.
 
-Card 1:
-Product Questions
-
-Description:
-Get assistance with product information,
-equipment and supplies.
-
-Card 2:
-Order Support
-
-Description:
-Receive help with orders, shipping and
-product availability.
-
-Card 3:
-Business Accounts
-
-Description:
-Learn how we can support your professional
-purchasing needs.
-
-Design direction:
-
-- Three equal-width desktop cards.
-- White card backgrounds.
-- Subtle green borders.
-- Rounded corners.
-- Consistent internal spacing.
-- Green SVG icons.
-- Centered headings and descriptions.
-- Responsive mobile stacking.
-- Reusable CSS and PHP where appropriate.
-
-Inspect existing reusable icon functions and
-card styles before introducing new code.
-
-After building the cards:
-
-- Apply responsive styling.
-- Verify desktop, tablet and mobile layouts.
-- Complete Contact page inspection.
-- Commit custom code to GitHub.
-- Create updated database backup.
-- Update project documentation.
-- Continue remaining business pages.
+Complete the current saving and recovery checkpoint first.
+Then inspect WooCommerce Accounts & Privacy settings.
+Do not change or save settings before review.
 
 ## 10. ACTIVE DOCUMENTATION TASK
 
-Project continuity documentation has been created.
-
-The secure Git allowlist has been verified.
-
-Final documentation review and GitHub publication
-remain pending until confirmed by terminal output.
-
-After confirming the documentation checkpoint,
-resume website development at:
-
-Step 12.2E.2
-Build the three Customer Support cards.
-
-Do not repeat completed development tasks.
+Complete the December 18 saving and recovery checkpoint.
+Review changes, commit, push and verify GitHub.
+Create and verify the database and website backups.
+Record actual verification results before closing.
 
 ## 11. LAUNCH BLOCKERS
 
-- Actual client product catalog.
-- Verified inventory and pricing.
-- Regulatory purchasing requirements.
-- Verified distribution permits.
-- Product labels and safety documentation.
-- Actual business contact information.
-- Shipping and fulfillment.
-- Payment processor approval.
-- Tax configuration.
-- Production hosting and domain.
-- Approved privacy and business policies.
-- Production email delivery.
-- Production Turnstile credentials.
-- Checkout and order testing.
-- Backup restoration testing.
+### Updated Launch Roadmap
+
+December 18:
+- Complete documentation, GitHub and recovery checkpoint.
+
+December 19:
+- Complete policy integration preparation.
+- Build remaining Equipment and Resources pages.
+- Obtain and prepare the actual product catalog.
+
+December 20:
+- Implement product purchasing eligibility controls.
+- Configure approved payment, shipping and tax settings.
+
+December 21:
+- Test checkout, inventory and order workflows.
+- Review security and prepare production hosting.
+
+December 22:
+- Production preparation, client review and corrections.
+
+December 23:
+- Final verification and conditional launch.
+
+The project is behind schedule.
+Prioritize safe, functional ecommerce over cosmetic work.
+Postpone live sales if critical launch requirements
+cannot be satisfied.
+
+### Outstanding Production Requirements
+
+- Client approval of all five business policies.
+- Actual business contact and legal entity information.
+- Final product catalog, pricing, images and inventory.
+- Verification of distribution permits and their scope.
+- Product classification and restricted purchasing controls.
+- Customer account strategy approval.
+- Shipping, fulfillment and carrier arrangements.
+- Payment processor approval and configuration.
+- Sales tax configuration.
+- Production hosting, domain and HTTPS.
+- Authenticated business email and production Turnstile.
+- Controlled email and transaction testing.
+- Final homepage and About page content approval.
+- Removal of test products and development placeholders.
+- WooCommerce update review and regression testing.
 - Final client approval.
 
-Do not launch live transactions until applicable
-requirements have been satisfied.
+Do not enable live transactions until all applicable
+critical requirements have been verified.
+
+Additional software expense reported today: $0.00.
+Actual total project costs and labor costs require
+separate financial reconciliation.
 
 ## 12. NEW CHAT CONTINUATION INSTRUCTIONS
 
