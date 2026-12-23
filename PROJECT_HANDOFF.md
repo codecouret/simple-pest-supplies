@@ -703,3 +703,118 @@ Subsequent development priorities:
 - Update permanent documentation at significant milestones.
 - Distinguish verified results from user-reported results.
 - Do not assume access to local files or GitHub.
+
+## POLICY REGRESSION COMPLETION - 2026-12-23
+
+### Current Development Status
+
+This checkpoint supersedes earlier pending policy regression
+and formatting cleanup instructions.
+
+### Completed Policy Layout Regression
+
+All five policy pages completed desktop and mobile testing:
+
+| Policy | Desktop | Mobile |
+| --- | --- | --- |
+| Privacy Policy | 8/8 | 8/8 |
+| Terms and Conditions | 8/8 | 8/8 |
+| Refund and Returns | 8/8 | 8/8 |
+| Shipping and Delivery | 8/8 | 8/8 |
+| Restricted Product Purchasing | 8/8 | 8/8 |
+
+Total: 80/80 checks passed.
+Console-verified checks: 24.
+Developer-confirmed checks without supplied console output: 56.
+
+Desktop testing used a viewport of at least 1025px.
+Mobile testing used a 390px viewport.
+
+Regression checks covered heading counts, content widths,
+maximum widths, centered content, left-aligned text,
+full-width footer and horizontal overflow.
+
+All five policies remain unpublished.
+Layout testing does not establish legal compliance.
+
+### Completed Formatting Cleanup
+
+Step 13.3C.2J completed.
+
+Child theme functions.php:
+20452 bytes to 20453 bytes.
+
+Child theme style.css:
+58708 bytes to 58709 bytes.
+
+Exactly one final newline added to each file.
+No functional PHP or CSS changes.
+
+Both original files preserved in:
+Backups/2026-12-23/formatting-before-cleanup-112101/
+
+PHP syntax validation: PASS.
+Email safety module syntax validation: PASS.
+Git whitespace validation: PASS.
+Approved file change verification: PASS.
+
+### Recovery Status
+
+December 23 recovery checkpoint completed.
+Final recovery checksums: 7/7 PASS.
+Final documentation copies: 4/4 PASS.
+Backup size: approximately 120 MB.
+
+The recovery checkpoint predates the formatting cleanup
+and this policy completion record.
+
+Isolated restoration testing remains pending.
+Encrypted off-device backup remains pending.
+
+### Current Git Status
+
+Formatting cleanup and policy completion documentation
+must be committed and synchronized before continuing.
+
+### Next Development Step
+
+After Git commit and remote verification:
+
+Step 13.4 - WooCommerce Product Catalog Development.
+
+Begin with a read-only catalog inventory and category audit.
+
+Do not create unverified commercial product listings.
+Do not assume product prices, availability, regulatory
+classification, shipping eligibility or supplier approval.
+
+The existing test product is development-only.
+
+Subsequent steps:
+
+13.5 - Restricted Purchasing Controls.
+13.6 - Final Navigation Integration.
+14 - Payments, Shipping and Taxes.
+15 - Checkout and Order Testing.
+16 - Security and Production Deployment.
+17 - Final Client Approval and Launch.
+
+### Project Progress
+
+Policy layout regression: 100 percent.
+Website construction milestone indicator: 50 percent.
+Next construction milestone: 62.5 percent.
+
+The original launch target was not met.
+Production readiness remains incomplete.
+
+### Safety Requirements
+
+Keep all five policies unpublished pending approval.
+Preserve outbound email safety controls.
+Do not enable live payments.
+Do not deploy to production.
+Do not expose private configuration or backups.
+Do not permit unverified restricted product purchases.
+
+Continue one controlled development step at a time.
