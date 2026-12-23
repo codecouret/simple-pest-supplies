@@ -691,3 +691,143 @@ add_shortcode(
     'sps_support_icon',
     'sps_support_icon_shortcode'
 );
+/**
+ * Simple Pest Supplies
+ * Equipment category SVG icons.
+ */
+function sps_equipment_icon_shortcode( $atts ) {
+
+    $atts = shortcode_atts(
+        array(
+            'type' => '',
+        ),
+        $atts,
+        'sps_equipment_icon'
+    );
+
+    $type = sanitize_key( $atts['type'] );
+
+    $icons = array(
+
+        'sprayers' =>
+            '<rect x="6" y="9" width="12" height="13" rx="3"/>
+             <path d="M12 9V3h5M9 6h6M18 13h2V7h-3"/>',
+
+        'application' =>
+            '<path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a5 5 0 0 0 6.4-6.4l-3 3-3-3z"/>',
+
+        'inspection' =>
+            '<circle cx="10.5" cy="10.5" r="6.5"/>
+             <path d="m16 16 5 5"/>',
+
+        'safety' =>
+            '<path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+             <path d="m9 12 2 2 4-4"/>',
+
+        'monitoring' =>
+            '<circle cx="12" cy="12" r="8"/>
+             <circle cx="12" cy="12" r="3"/>
+             <path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>',
+
+        'accessories' =>
+            '<circle cx="12" cy="12" r="7"/>
+             <circle cx="12" cy="12" r="3"/>
+             <path d="M12 2v3M12 19v3M2 12h3M19 12h3
+                      M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>',
+
+    );
+
+    if ( ! isset( $icons[ $type ] ) ) {
+        return '';
+    }
+
+    return '<span class="sps-equipment-icon" aria-hidden="true">'
+        . '<svg xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false">'
+        . $icons[ $type ]
+        . '</svg></span>';
+}
+
+add_shortcode(
+    'sps_equipment_icon',
+    'sps_equipment_icon_shortcode'
+);
+
+/* =========================================
+   SPS RESOURCE LIBRARY ICONS
+========================================= */
+
+function sps_resource_library_icon_shortcode( $atts ) {
+
+    $atts = shortcode_atts(
+        array( 'type' => '' ),
+        $atts,
+        'sps_resource_library_icon'
+    );
+
+    $type = sanitize_key( $atts['type'] );
+
+    $icons = array(
+
+        'labels' =>
+            '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+             <path d="M14 2v6h6"/>
+             <path d="M8 13h8M8 17h8"/>',
+
+        'equipment' =>
+            '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-7.8 7.8a2.1 2.1 0 0 1-3-3l7.8-7.8a6 6 0 0 1 7.9-7.9z"/>',
+
+        'safety' =>
+            '<path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+             <path d="m9 12 2 2 4-4"/>',
+
+        'purchasing' =>
+            '<rect x="5" y="4" width="14" height="18" rx="2"/>
+             <rect x="9" y="2" width="6" height="4" rx="1"/>
+             <path d="M9 11h6M9 15h6M9 19h6"/>',
+
+        'account' =>
+            '<rect x="3" y="7" width="18" height="14" rx="2"/>
+             <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+             <path d="M3 13h18M10 13v2h4v-2"/>',
+
+        'support' =>
+            '<path d="M3 14v-3a9 9 0 0 1 18 0v3"/>
+             <rect x="3" y="12" width="4" height="7" rx="2"/>
+             <rect x="17" y="12" width="4" height="7" rx="2"/>
+             <path d="M21 19c0 2-2 3-5 3h-2"/>'
+    );
+
+    if ( ! isset( $icons[ $type ] ) ) {
+        return '';
+    }
+
+    return '<span class="sps-equipment-icon sps-resource-library-icon" aria-hidden="true">'
+        . '<svg xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false">'
+        . $icons[ $type ]
+        . '</svg></span>';
+}
+
+add_shortcode(
+    'sps_resource_library_icon',
+    'sps_resource_library_icon_shortcode'
+);
