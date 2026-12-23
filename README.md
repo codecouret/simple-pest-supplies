@@ -352,3 +352,177 @@ critical production and regulatory requirements.
 The development backup is verified.
 Final documentation commit and synchronization must
 be verified before closing the saving checkpoint.
+
+
+## VERIFIED DEVELOPMENT CHECKPOINT - 2026-12-23
+
+This checkpoint supersedes earlier development status,
+saving status, launch schedules and resume instructions.
+Previous entries remain preserved as historical records.
+
+### Completed Development
+
+- WooCommerce Accounts and Privacy preparation completed locally.
+- Guest checkout disabled as a proposed purchasing strategy.
+- Customer account creation enabled.
+- Automatic personal data deletion remains unconfigured.
+- Registration and checkout privacy notices prepared.
+- All five business policies remain in draft status.
+- Equipment page constructed and responsive layout tested.
+- Resources page constructed with six resource categories.
+- Equipment and Resources SVG shortcode systems implemented.
+- EPA, NYS DEC and OSHA resource links added.
+- Resources contact and shopping CTA buttons added.
+- Resources grid alignment corrected.
+- Full-width charcoal footer background corrected.
+- Contact page spacing retained by user decision.
+- Reusable policy content width restored to 900px.
+- Browser stylesheet delivery discrepancy resolved.
+- Exact cause of the earlier stale stylesheet remains unconfirmed.
+
+### Development Verification
+
+- Equipment final checks: 16 of 16 reported passed by user.
+- Resources responsive checks: 96 of 96 reported passed by user.
+- Resources tested at desktop, tablet and mobile widths.
+- Raw final Equipment and Resources test outputs were not retained.
+- Privacy Policy desktop regression: 8 of 8 verified.
+- Privacy Policy mobile regression remains pending.
+- Remaining four policy page regressions remain pending.
+- PHP syntax validation passed.
+- Email safety module syntax validation passed.
+- Git whitespace validation passed.
+- Minor end-of-file formatting cleanup remains pending.
+
+### Verified GitHub Checkpoint
+
+- Branch: main.
+- Development commit: f9a254708522b1a761c8aceb797dd23bc622f13e.
+- Two intended child theme files committed.
+- 473 insertions and 3 deletions.
+- Local and live GitHub commit hashes matched.
+- Working directory was clean.
+- wp-config.php remains excluded from Git.
+- No production deployment performed.
+
+### Verified Recovery Backup
+
+- Backup date: December 23, 2026.
+- Recovery folder: development-checkpoint-f9a2547.
+- Database export: database.sql.
+- Database size: approximately 6.8 MB.
+- Database tables: 52.
+- Essential database table checks: 5 of 5 passed.
+- Original and backup database files matched.
+- Database SHA-256 checksum passed.
+- Website archive: website-files-095131.zip.
+- Website archive size: approximately 102 MB.
+- Critical website file checks: 14 of 14 passed.
+- Archived media files: 137.
+- ZIP archive integrity verification passed.
+- Website archive SHA-256 checksum passed.
+- Git directory excluded from archive.
+- Backup directory permissions: 700.
+- Backup file permissions: 600.
+
+The website archive preserves development commit f9a2547
+and predates this documentation update.
+
+### Remaining Recovery Requirements
+
+- Commit and push this documentation update.
+- Verify the final documentation commit against GitHub.
+- Preserve updated documentation in the recovery folder.
+- Create the final recovery checkpoint manifest.
+- Verify final documentation and backup checksums.
+- Isolated restoration testing remains pending.
+- Encrypted off-device backup remains pending.
+- Never upload database exports or private archives to GitHub.
+
+### Current Project Milestones
+
+- Development foundation: built.
+- Branding and design: built, final approval pending.
+- Website architecture: built.
+- Homepage: built, final content approval pending.
+- Business pages and product catalog: in progress.
+- Ecommerce functionality: pending completion.
+- Security and production deployment: pending.
+- Final testing and launch: pending.
+
+Construction milestone indicator: 50 percent.
+Formally closed milestones: 3 of 8.
+Next construction milestone: 62.5 percent.
+
+These figures represent milestone counts, not measured
+production readiness or percentage of remaining labor.
+
+### Outstanding Production Requirements
+
+- Obtain actual client business and contact information.
+- Obtain approved product catalog, prices and inventory.
+- Verify product labels and safety data sheets.
+- Verify permits, licenses and purchasing eligibility.
+- Implement restricted product purchasing controls.
+- Confirm mandatory account strategy with client.
+- Configure approved payment processing.
+- Configure shipping rules and applicable taxes.
+- Remove provisional free shipping where inappropriate.
+- Remove test products before production launch.
+- Complete checkout and order management testing.
+- Review and approve all five business policies.
+- Restore approved policy links in footer and checkout.
+- Restore approved Privacy Policy link in Contact form.
+- Configure production email and Turnstile credentials.
+- Review pending software updates and compatibility.
+- Complete security, hosting, domain and HTTPS configuration.
+- Complete final client acceptance testing.
+- Reconcile actual project expenses and labor costs.
+
+### Revised Launch Position
+
+The original December 23, 2026 launch target has not been met.
+Do not launch until critical production, regulatory, security
+and client approval requirements have been satisfied.
+
+A revised launch date requires confirmation of outstanding
+client information and remaining implementation work.
+
+### Exact Next Development Step
+
+First complete the December 23 documentation and recovery
+checkpoint, including GitHub synchronization and manifest.
+
+Then resume Step 13.3C.2I:
+
+- Complete Privacy Policy mobile regression testing.
+- Test the remaining four policy pages on desktop and mobile.
+- Keep all five policies unpublished.
+- Complete minor code formatting cleanup and validation.
+
+After regression testing, proceed to Step 13.4:
+Product Catalog Development.
+
+Subsequent development priorities:
+
+- Step 13.5: Restricted Product Purchasing.
+- Step 13.6: Navigation and approved policy integration.
+- Step 14: Payments, Shipping and Taxes.
+- Step 15: Checkout and Order Management.
+- Step 16: Security and Production Deployment.
+- Step 17: Final Client Approval and Launch.
+
+### Mandatory Continuation Rules
+
+- Continue one controlled step at a time.
+- Verify actual results before advancing.
+- Do not rebuild completed Equipment or Resources pages.
+- Do not repeat completed Accounts and Privacy preparation.
+- Do not publish unapproved policies.
+- Do not enable live payments or outbound customer emails.
+- Preserve local email safety controls.
+- Protect credentials and private backups.
+- Prioritize safe commercial launch readiness.
+- Update permanent documentation at significant milestones.
+- Distinguish verified results from user-reported results.
+- Do not assume access to local files or GitHub.
