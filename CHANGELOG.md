@@ -986,3 +986,260 @@ Do not expose private configuration or backups.
 Do not permit unverified restricted product purchases.
 
 Continue one controlled development step at a time.
+
+
+## INVENTORY PROTECTION REGRESSION COMPLETION - 2026-12-27
+
+### Project identity
+
+- Project: Simple Pest Supplies
+- Developer: AnthraScale LLC
+- Environment: Local development only
+- Platform: WordPress and WooCommerce
+- WooCommerce version: 11.3.1
+- PHP version: 8.3.36
+- Git branch: main
+- Previous recovery checkpoint: 2c1a638
+- Production deployment: Not authorized
+
+### Defect SPS-DEF-001
+
+Status: Technically resolved within tested cart scenarios.
+Formal closure pending Git commit and remote verification.
+
+Original observed behavior:
+An excessive cart quantity could persist in the WooCommerce
+cart session despite an insufficient inventory error.
+
+Demonstration product:
+
+- Product: Professional Pump Sprayer
+- SKU: SPS-TEST-001
+- Unit price: $89.99
+- Managed stock: 10
+- Backorders: Disabled
+- Excessive requested quantity: 11
+- Original invalid persisted subtotal: $989.89
+
+The original defect did not establish that an invalid order
+could successfully complete checkout.
+
+### Implemented solution
+
+Created Simple Pest Custom plugin version 1.0.0.
+
+Source files:
+
+- wp-content/plugins/simple-pest-custom/simple-pest-custom.php
+- wp-content/plugins/simple-pest-custom/includes/inventory-validation.php
+- wp-content/plugins/simple-pest-custom/tests/inventory-validation-test.php
+
+Implementation includes:
+
+- Dependency-aware plugin initialization.
+- Server-side cart quantity increase validation.
+- Preservation of previous validation failures.
+- Managed inventory and backorder policy checks.
+- Sold-individually and stock-status validation.
+- Shared inventory aggregation.
+- Held stock consideration.
+- Current-order reservation exclusion.
+- Conservative sequential cart-update validation.
+- Corrective reduction and removal support.
+- Validator-level malformed quantity handling.
+- Native resulting-cart stock verification.
+- Duplicate resulting-cart notice prevention.
+
+Registered hooks:
+
+- woocommerce_update_cart_validation
+- woocommerce_update_cart_action_cart_updated
+
+The resulting-cart verification reports native inventory
+errors without independently rolling back cart mutations.
+
+Native WooCommerce checkout validation remains responsible
+for rejecting invalid inventory during classic checkout.
+
+### Source integrity
+
+- Plugin bootstrap: 69 lines.
+- Inventory module: 324 lines.
+- Permanent regression suite: 593 lines.
+- Total: 986 lines.
+
+All three files passed PHP syntax validation.
+
+SHA-256 fingerprints:
+
+Bootstrap:
+c86e7adedd630d2740ace66002102d1e5bf97b422b78f19174574fce51d6412d
+
+Inventory module:
+7db3b6e2b3611af48e78f9b8276b3bfc7ec5af02360213c831c409e05f6196a1
+
+Permanent regression suite:
+255f04cc5378b8f3ad5ae45bc60faf80d9d562d1769d8a85102db103cc52a4f0
+
+### Verified regression results
+
+| Test suite | Passed |
+|---|---:|
+| Cart mutation and persistence | 64/64 |
+| Isolated checkout runtime | 34/34 |
+| Final browser session integrity | 15/15 |
+| Permanent plugin regression rerun | 47/47 |
+| Total selected assertions | 160/160 |
+
+These counts exclude other preliminary checks and do not
+represent 160 unique test scenarios.
+
+Permanent regression coverage:
+
+- Basic quantity validation: 9/9
+- Inventory policy validation: 6/6
+- Stock reservation logic: 6/6
+- Shared inventory validation: 6/6
+- Invalid cart recovery: 3/3
+- Malformed input validation: 9/9
+- Resulting-cart verification: 8/8
+
+Permanent tests use simulated WordPress and WooCommerce
+dependencies and do not prove live concurrent reservations.
+
+### Actual storefront cart regression
+
+| Starting quantity | Requested | Persisted | Result |
+|---:|---:|---:|---|
+| 2 | 11 | 2 | Rejected |
+| 2 | 5 | 5 | Accepted |
+| 5 | 10 | 10 | Accepted |
+| 10 | 11 | 10 | Rejected |
+| 10 | 2 | 2 | Accepted |
+
+Independent server retrieval confirmed persistence.
+
+Excessive boundary requests produced the custom inventory
+error without a misleading cart update success notice.
+
+Final verified browser state:
+
+- Product quantity: 2
+- Default quantity: 2
+- Minimum quantity: 0
+- Maximum quantity: 10
+- Quantity increment: 1
+- Subtotal: $179.98
+- WooCommerce error notices: None
+- Unexpected success notices: None
+- Cart endpoint unchanged
+
+### Native checkout validation
+
+Installed WooCommerce source inspection confirmed:
+
+- Checkout invokes native cart validation.
+- Native stock validation considers aggregate and held stock.
+- Inventory failures produce WooCommerce error notices.
+- Classic checkout order creation requires zero error notices.
+
+Isolated runtime validation used actual installed WooCommerce
+classes, the demonstration product, an in-memory session
+and an isolated cart.
+
+Results:
+
+- Quantity 2: Accepted, zero errors.
+- Quantity 10: Accepted, zero errors.
+- Quantity 11: Rejected, one inventory error.
+- Corrective quantity 2: Accepted, zero errors.
+
+The error-count portion of the native order creation gate
+was evaluated successfully.
+
+Full checkout processing and order creation were not invoked.
+No payment was submitted.
+
+Original runtime references were restored.
+Product stock and price remained unchanged.
+Final browser cart integrity passed 15/15.
+
+### Recovery and safety
+
+Previous full recovery checkpoint:
+
+Backups/2026-12-25/pre-inventory-protection-2c1a638
+
+Database export and website archive integrity were verified
+during checkpoint creation.
+
+Full restoration and off-device backup verification remain
+outstanding.
+
+All three plugin fingerprints matched before and after
+the final permanent regression execution.
+
+Local outbound email remains disabled.
+
+### Development shell compatibility
+
+The initial documentation update stopped during preflight
+because of likely Zsh scalar word-splitting incompatibility.
+
+Recovery preflight confirmed no tracked or staged changes,
+no partial documentation records and intact plugin sources.
+
+Future multi-file scripts should explicitly use Bash with
+properly quoted arrays, compatible with macOS Bash 3.2.
+
+### Outstanding requirements
+
+- Responsive purchasing and quantity-control usability.
+- Hidden duplicate quantity-input validation issue.
+- Production packaging exclusion of development tests.
+- Full checkout integration testing.
+- Concurrent purchasing and actual stock reservation testing.
+- Verified commercial product specifications and images.
+- Supplier, pricing and fulfillment approval.
+- Restricted product purchasing and regulatory controls.
+- Payment, shipping and taxation configuration.
+- Production security and deployment verification.
+- Client and legal policy approval.
+
+No production readiness claim is made.
+
+### Project progress
+
+- Inventory technical regression: 9/9 stages complete.
+- Inventory defect: Technically resolved in tested scope.
+- Formal milestone closure: Documentation and Git pending.
+- Custom plugin milestone: Approximately 75% before closure.
+- Professional product page: Approximately 40%.
+- Product catalog development: Approximately 50%.
+- Overall website construction: Approximately 50%.
+
+Construction percentages are planning estimates, not
+production-readiness measurements.
+
+### Exact continuation point
+
+Current step:
+13.4E.5E.6E.3H.1B - Corrected documentation update.
+
+Next steps:
+
+1. Verify documentation changes and recovery backups.
+2. Stage only approved plugin and documentation files.
+3. Review staged changes and source fingerprints.
+4. Commit the inventory protection implementation.
+5. Push and verify the remote GitHub checkpoint.
+6. Formally close SPS-DEF-001 within its tested scope.
+7. Resume 13.4E.5F - Responsive purchasing functionality.
+
+Responsive testing must cover desktop, tablet and mobile,
+including quantity controls, cart totals, overflow,
+AJAX behavior and hidden input validation.
+
+Continue one controlled step at a time.
+Verify each result before proceeding.
+Protect local data, credentials and production systems.
