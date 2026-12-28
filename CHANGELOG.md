@@ -1295,3 +1295,42 @@ No checkout order or payment was submitted during milestone closure.
 Continue one controlled step at a time.
 Do not repeat completed inventory implementation or regression work
 unless source changes or new evidence require it.
+
+
+## DEVELOPMENT CHECKPOINT - 2026-12-28
+
+### Added
+
+- Master product catalog workbook preservation.
+- Five draft demonstration products through CSV import.
+- Professional Shop banner and catalog presentation.
+- Shop category navigation and filter infrastructure.
+- Responsive cart quantity management script.
+- Cart-specific child theme script registration.
+
+### Verified
+
+- CSV import resulted in five draft demonstration products.
+- Application Method filter displayed Spraying.
+- Single-product cart quantity recovery and update behavior.
+- Quantity 2 and subtotal $179.98 after refresh.
+- Database export: 52 tables, approximately 7.0 MB.
+- Website archive: approximately 106 MB.
+- Archive integrity test passed.
+- Six critical website files confirmed in archive.
+
+### Recovery
+
+- Corrected MySQL 8.0 backup executable path.
+- Recovered from database authentication failure.
+- Preserved failed partial database export.
+- Created private database and website backup files.
+- Preserved original documentation and master catalog.
+
+### Pending
+
+- Final filter and responsive cart regression coverage.
+- Source checkpoint commit and GitHub synchronization.
+- Restricted purchasing implementation.
+- Full restoration testing and off-device backup.
+- Client approvals and production readiness.

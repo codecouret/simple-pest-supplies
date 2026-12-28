@@ -1127,3 +1127,88 @@ No checkout order or payment was submitted during milestone closure.
 Continue one controlled step at a time.
 Do not repeat completed inventory implementation or regression work
 unless source changes or new evidence require it.
+
+
+## DEVELOPMENT CHECKPOINT - 2026-12-28
+
+### Resume instructions
+
+Read PROJECT_MASTER_PLAN.md, PROJECT_HANDOFF.md,
+CHANGELOG.md and README.md before continuing.
+
+Do not repeat completed development work.
+
+Current estimated construction progress: 70%.
+
+Next development phase:
+13.5A - Restricted Product Purchasing Infrastructure.
+
+Before implementing new functionality:
+- Complete the December 28 recovery checkpoint.
+- Inspect and verify pending source changes.
+- Commit and synchronize approved source changes.
+- Confirm the working tree and remote repository status.
+
+### Development environment
+
+- macOS Big Sur 11.7.11.
+- Intel iMac.
+- Visual Studio Code.
+- MAMP local development.
+- PHP 8.3.36.
+- MySQL 8.0.
+- WordPress and WooCommerce.
+- Blocksy parent theme and custom child theme.
+
+Project directory:
+/Applications/MAMP/htdocs/simple-pest-supplies
+
+Local website:
+http://localhost:8888/simple-pest-supplies/
+
+Database:
+simple_pest_supplies
+
+MySQL port:
+8889
+
+Correct mysqldump executable:
+/Applications/MAMP/Library/bin/mysql80/bin/mysqldump
+
+Git branch:
+main
+
+Pre-checkpoint commit:
+fa1c1f987138bcab21ca82d2748b2c0bb76423e3
+
+Pending source changes observed:
+- wp-content/themes/simple-pest-child/functions.php
+- wp-content/themes/simple-pest-child/assets/
+
+### Current catalog
+
+Published development product:
+SPS-TEST-001 - Professional Pump Sprayer.
+
+Draft demonstration products:
+SPS-TEST-002 - Demo Hand Duster.
+SPS-TEST-003 - Demo Snap Trap.
+SPS-TEST-004 - Demo Monitoring Station.
+SPS-TEST-005 - Demo Protective Gloves.
+SPS-TEST-006 - Demo Exclusion Supplies.
+
+Do not publish draft demonstration products for commercial sale.
+
+### Outstanding checks
+
+- Final Shop sidebar and mobile layout confirmation.
+- Functional product filter testing.
+- Remaining responsive cart edge cases.
+- Restricted purchasing regulatory verification.
+- Client product, pricing, fulfillment and policy approvals.
+- Production hosting and payment configuration.
+- Full backup restoration and off-device protection.
+
+Continue one controlled step at a time.
+Prioritize first-customer launch readiness.
+Report milestones and estimated progress.

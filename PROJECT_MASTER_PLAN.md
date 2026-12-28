@@ -1612,3 +1612,78 @@ No checkout order or payment was submitted during milestone closure.
 Continue one controlled step at a time.
 Do not repeat completed inventory implementation or regression work
 unless source changes or new evidence require it.
+
+
+## DEVELOPMENT CHECKPOINT - 2026-12-28
+
+### Overall status
+
+- Estimated website construction: 70%.
+- This estimate is not a production-readiness certification.
+- Development remains local through MAMP.
+- Coming Soon must remain enabled.
+- No real customer transactions authorized.
+
+### Product catalog infrastructure
+
+- Seven parent categories and 25 child categories established.
+- Eight global product attributes established.
+- 53 attribute terms configured.
+- Master product catalog workbook preserved.
+- CSV product import workflow demonstrated successfully.
+- One published development product and five draft demo products.
+- All demonstration products remain unauthorized for commercial sale.
+
+### Professional product and shop design
+
+- Professional product page template constructed.
+- Product description and technical specification structure established.
+- Branded Shop banner configured.
+- Product cards and responsive catalog layout configured.
+- Shop category navigation established.
+- Price, availability, application method and target pest filter blocks configured.
+- Application Method filter displayed Spraying on storefront.
+- Left sidebar adjustment reported complete by developer.
+- Final visual confirmation and functional filter regression remain pending.
+
+### Responsive cart quantity protection
+
+- Custom cart-quantity.js implementation created.
+- Cart-specific script registration added to child theme functions.php.
+- Single-product responsive quantity synchronization tested.
+- Hidden duplicate quantity input validation addressed.
+- Invalid quantity and cart update recovery tested.
+- Quantity 2 and subtotal $179.98 confirmed after refresh.
+- SPS-DEF-003 remains open pending remaining edge-case tests.
+- Multi-product, sold-individually and AJAX replacement coverage pending.
+- Server-side inventory validation remains required.
+
+### Next development phase
+
+Step 13.5A - Restricted Product Purchasing Infrastructure.
+
+Proposed classifications:
+- Standard.
+- Restricted.
+- Pending verification.
+
+Unverified classifications must fail closed.
+Purchasing authorization must be enforced server-side.
+Applicable regulatory requirements and product documentation
+must be verified before commercial use.
+
+### Remaining roadmap
+
+1. Restricted purchasing and customer eligibility.
+2. Navigation and catalog refinements.
+3. Payments, shipping and tax configuration.
+4. Checkout, accounts and order lifecycle.
+5. Security, hosting and deployment.
+6. Final regression and client acceptance.
+
+### Launch planning
+
+- Revised conditional target: January 10, 2027.
+- Available development time: 2-3 hours per day.
+- Client product information and approvals remain dependencies.
+- No live launch until required safety and commercial checks pass.

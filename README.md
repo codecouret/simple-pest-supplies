@@ -950,3 +950,36 @@ No checkout order or payment was submitted during milestone closure.
 Continue one controlled step at a time.
 Do not repeat completed inventory implementation or regression work
 unless source changes or new evidence require it.
+
+
+## DEVELOPMENT CHECKPOINT - 2026-12-28
+
+Simple Pest Supplies is a professional B2B pest control
+ecommerce website under active local development.
+
+Estimated construction progress: 70%.
+
+Current infrastructure includes:
+- WordPress and WooCommerce.
+- Blocksy custom child theme.
+- Custom inventory validation.
+- Local outbound email safety controls.
+- Professional product catalog and Shop presentation.
+- Global product attributes and filter infrastructure.
+- Responsive cart quantity management.
+
+The website is not yet approved for production sales.
+
+Next development phase:
+13.5A - Restricted Product Purchasing Infrastructure.
+
+Refer to PROJECT_MASTER_PLAN.md for the development roadmap,
+PROJECT_HANDOFF.md for continuation instructions,
+and CHANGELOG.md for development history.
+
+A local database and website archive were created
+on December 28, 2026. Original documentation and
+the master product catalog were also preserved.
+
+Full restoration testing, final backup verification,
+source synchronization and production approval remain pending.

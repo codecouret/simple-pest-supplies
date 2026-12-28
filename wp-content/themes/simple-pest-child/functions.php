@@ -831,3 +831,39 @@ add_shortcode(
     'sps_resource_library_icon',
     'sps_resource_library_icon_shortcode'
 );
+
+
+/**
+ * Load responsive quantity management on the WooCommerce cart.
+ *
+ * Defect reference: SPS-DEF-003.
+ */
+function sps_enqueue_cart_quantity() {
+
+    if ( ! function_exists( 'is_cart' ) || ! is_cart() ) {
+        return;
+    }
+
+    $relative_path = '/assets/js/cart-quantity.js';
+
+    $script_path = get_stylesheet_directory()
+        . $relative_path;
+
+    if ( ! is_readable( $script_path ) ) {
+        return;
+    }
+
+    wp_enqueue_script(
+        'sps-cart-quantity',
+        get_stylesheet_directory_uri() . $relative_path,
+        array( 'jquery' ),
+        filemtime( $script_path ),
+        true
+    );
+}
+
+add_action(
+    'wp_enqueue_scripts',
+    'sps_enqueue_cart_quantity',
+    30
+);
